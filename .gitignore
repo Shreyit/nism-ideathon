@@ -1,0 +1,30 @@
+# Raw SEBI survey data (too large for GitHub; keep locally)
+/Investor survey 2015/
+/Investor Survey 2025 Respondents Data/
+*.zip
+
+# Working copy of the 2025 data, rebuilt from the raw file
+/work/data/*.csv
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Node packages
+node_modules/
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+
+# Office lock files and macOS files
+~$*
+.DS_Store
+
+# Always keep the final submission files
+!/submission/NiveshSetu_Presentation.pptx
+!/submission/NiveshSetu_Presentation.pdf
+!/submission/NiveshSetu_Report.docx
+!/submission/NiveshSetu_Report.pdf

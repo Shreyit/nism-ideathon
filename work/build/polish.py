@@ -1,0 +1,16 @@
+s=open('build/deck.js',encoding='utf8').read()
+def r(a,b,n=1):
+    global s
+    assert s.count(a)==n,(s.count(a),a); s=s.replace(a,b)
+r('name:"title",type:"title",x:X,y:0.4,w:WID,h:1.0,','name:"title",type:"title",x:X,y:0.62,w:WID,h:0.78,')
+r(' {placeholder:{options:{name:"source",',' {placeholder:{options:{name:"heading",type:"body",x:X,y:0.3,w:WID,h:0.34,fontSize:15,bold:true,color:C.accent3,align:"left",valign:"middle",margin:0},text:""}},\n {placeholder:{options:{name:"source",')
+r('const mk=(title,src,notes,sec)=>{const s=pres.addSlide({masterName:"CONTENT",sectionTitle:sec});','const HEADS=["Case Study Overview","Lacunae Identified","Idea Statement","Solution Framework / Design","Resources Required","Stakeholders & Regulators Involved","Regulatory Perspective","Suggested Regulatory / Policy Changes","Probability of Scam Reduction / Risk Mitigation","Impact & Feasibility"];let hi=0;\nconst mk=(title,src,notes,sec)=>{const s=pres.addSlide({masterName:"CONTENT",sectionTitle:sec});s.addText((hi+1)+". "+HEADS[hi++],{placeholder:"heading"});')
+r('T(s,t,11.45,1.12+i*2.2,1.6,0.5,{color:C.background1,fontSize:20,bold:true})','T(s,t,11.45,1.1+i*2.2,1.6,0.5,{color:C.background1,fontSize:20,bold:true,valign:"middle"})',2)
+r('fill:{color:C.text2},fontSize:16}})','fill:{color:C.text2},fontSize:16,valign:"middle"}})')
+r('knows whom to call.",options:{fontSize:24,','knows whom to call.",options:{fontSize:22,')
+r('"SEBI Investor Awareness Test (SIAT)"],17)','"SEBI Investor Awareness Test (SIAT)","If our pilot works, SEBI could build these steps into Saarthi"],18)')
+r('"An informed decision to wait counts as success"],17)','"A check card people can forward to the WhatsApp group where a tip appears","An informed decision to wait counts as success"],17)')
+r('rowH:[0.5,1.1,1.1,0.95,0.95]','rowH:[0.5,1.2,1.2,1.1,1.1]')
+r('not by whether people can spot a bad offer"],16)','not by whether people can spot a bad offer"],18)')
+r('"Offline-ready web page"','"Web page that works offline"')
+open('build/deck.js','w',encoding='utf8').write(s)

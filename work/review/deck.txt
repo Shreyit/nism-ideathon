@@ -1,0 +1,313 @@
+<!-- Slide number: 1 -->
+NISM Ideathon 2026
+1
+Pause
+NiveshSetu
+2
+Check
+Beyond Financial Literacy: Social Networks and the Financial Awareness–Action Gap in India
+Divy Gauba  |  Shreyit Sinha  |  Utkarsh Rangari
+Tata Institute of Social Sciences (TISS), Mumbai
+Mentor: Dr. Purushottam Bhandare
+3
+Decide
+
+### Notes:
+NiveshSetu means a bridge to investing. Our message in three words: pause, check, decide. The evidence comes from SEBI's Investor Survey 2025, including our own analysis of the respondent-level data.
+
+<!-- Slide number: 2 -->
+Sunita has heard of mutual funds, but not whom to trust
+85 of 100  aware households do not invest
+Sunita, 36, tailor, small-town Maharashtra
+Household income ₹18,000 a month. After essentials and a loan, ₹1,000 is left.
+
+### Chart: Share of households (%)
+
+| Category | Know a securities product | Invest |
+| --- | --- | --- |
+| All India | 63.0 | 9.5 |
+| Urban | 74.0 | 15.0 |
+| Rural | 56.0 | 6.0 |
+| Households like Sunita’s | 61.0 | 7.0 |
+
+Relative: “I lost money in shares.”
+Video: “Double your savings in six months.”
+WhatsApp group: “Guaranteed tips. Join today.”
+She does nothing, or one day trusts the wrong person.
+Source: SEBI Investor Survey 2025, authors’ weighted analysis, n = 91,950 households; similar households n = 1,445. Sunita is fictional.
+2
+
+### Notes:
+Sunita is fictional. Her household earns about 18,000 rupees a month and has about 1,000 left after essentials and a loan. Three voices pull her in different directions. The chart shows she is typical: 85 of every 100 aware households do not invest. Similar households means skilled workers, artisans and petty traders in small towns and villages with a household income of 15,001 to 20,000 rupees.
+
+<!-- Slide number: 3 -->
+People lack trusted guidance, not awareness
+Doubt
+Informal advice
+Weak protection
+Why aware people do not invest
+Investors’ top three sources
+Where a grievance would go first
+
+### Chart
+
+| Category | Share (%) |
+| --- | --- |
+| Cost | 26.0 |
+| Trust | 51.0 |
+| Risk, returns | 73.0 |
+| Complexity | 74.0 |
+
+### Chart
+
+| Category | Share (%) |
+| --- | --- |
+| No official | 64.0 |
+| Any informal | 90.0 |
+
+### Chart
+
+| Category | Share (%) |
+| --- | --- |
+| SEBI | 14.0 |
+| Broker | 22.0 |
+| Police | 62.0 |
+
+Risk and complexity outweigh cost.
+Informal: friends, finfluencers and online groups.
+Only 6% know SEBI’s grievance mechanisms.
+Why current efforts fall short: fewer than 1% have attended an investor education programme. 55% of aware non-investors have low knowledge, do not name SEBI and do not know its grievance mechanisms.
+Source: SEBI Investor Survey 2025, pp. 44, 71, 77–78; investor sources and the 55% figure are authors’ analysis. Barriers are shares of responses from aware non-investors.
+3
+
+### Notes:
+Three gaps. Doubt: complexity and risk matter far more than cost. Informal advice: 90 percent of investors name friends, finfluencers or online groups in their top three sources, and 64 percent name no official source. Weak protection: 55 percent of aware non-investors have low knowledge, do not name SEBI and do not know its grievance mechanisms. The survey does not ask about scams, so this is a protection gap and not a count of victims. Education exists but reaches few.
+
+<!-- Slide number: 4 -->
+NiveshSetu helps people check a tip before they act on it
+A free, phone-based guide that helps people check a financial tip and find the right official help. It recommends no product and handles no money.
+Already exists, and we link to it
+What we add
+Project Jagrook and the free beginner course
+Saarthi app and SEBI’s calculators
+SEBI Check and “@valid” UPI IDs
+SEBI Investor Awareness Test (SIAT)
+Guidance based on what holds you back and whom you listen to
+A test of judgement with both genuine and fake offers
+An informed decision to wait counts as success
+Existing services: SEBI Annual Report 2025–26, ch. 8; SEBI press releases 64/2025 and 61/2026. Based on our own search of public tools.
+4
+
+### Notes:
+India does not lack investor education. We do not duplicate it. We add a last step: we ask what is holding a household back and whom it listens to, send it to the right official resource, and measure whether judgement improves. Waiting can be a good decision. We found no public tool that combines these, but we do not claim to be the first.
+
+<!-- Slide number: 5 -->
+Five short steps take a user from a tip to the right help
+Ask
+What holds you back? Whom do you listen to? No personal ID needed.
+1
+Check this tip
+“Double your savings in six months”
+Check
+Registered with SEBI? Confirmed on SEBI Check? Guaranteed returns? Being rushed?
+2
+Registered with SEBI?
+No
+SEBI Check confirms?
+No
+Practise
+Genuine offers, fake offers and a low-income month for a fictional household.
+3
+Guaranteed returns?
+Yes
+Asked to hurry?
+Yes
+Explain
+Say in your own words what could go wrong. If unclear, try a simpler card.
+4
+Stop. Do not pay.
+Route
+One official resource or contact. The group repeats the card after three months.
+5
+Already paid? Call 1930 now.
+Design illustration, not a working product. All practice cases use fictional households and products.
+5
+
+### Notes:
+Walk through Sunita's session. Ask: she fears loss and listens to relatives and videos. Check: the video promises guaranteed returns, so she stops. Practise: she handles genuine offers, fake offers and a low-income month. Explain: she says in her own words what could go wrong. Route: she is sent to SEBI's free beginner course and decides to wait. The community group repeats the card after three months, so no phone numbers are stored.
+
+<!-- Slide number: 6 -->
+A pilot needs ₹15,000 and tools we already have
+
+### Chart: Pilot budget: ₹15,000
+
+| Category | Budget (₹) |
+| --- | --- |
+| Contingency | 1000.0 |
+| Hosting | 2000.0 |
+| Materials | 3000.0 |
+| Translation, review | 4000.0 |
+| Outreach, travel | 5000.0 |
+
+Hardware
+Our own laptops
+Two or three shared phones
+Printed cards for people without a phone
+Software
+Offline-ready web page
+Free and open-source tools
+Fixed, visible rules, with no automated advice
+People
+Three students: data, content, fieldwork
+Mentor and bilingual reviewer
+Community facilitators
+Budget is the team’s own estimate, not a vendor quote. Student time is not costed.
+6
+
+### Notes:
+The pilot is deliberately cheap. We already own the laptops. The page is a simple offline-ready web page with fixed rules and no automated advice. The largest cost is outreach. We would like to work with SEBI's existing trainers and self-help groups instead of building a new network.
+
+<!-- Slide number: 7 -->
+Each problem has a different door, and we teach which one
+
+| Situation | Go to | Agency |
+| --- | --- | --- |
+| Before paying a broker, adviser or fund | SEBI Check and the registered-intermediary list | SEBI |
+| Complaint against a regulated firm | The firm, then SCORES, then SMART ODR | SEBI |
+| Money lost to online fraud | Call 1930 at once, or cybercrime.gov.in | Police and Home Ministry |
+| Illegal deposit scheme | Sachet portal | RBI |
+
+Partners we propose
+NISM
+Exchanges, depositories, AMFI
+Self-help groups, worker associations
+TISS
+Reviews the content
+Share official material
+Reach households
+Ethics and evaluation
+Sources: SEBI, SCORES FAQ, MHA replies in Parliament (2026), RBI press release (2016). Roles for partners are proposals; none has been approached yet.
+7
+
+### Notes:
+62 percent would go to the police first with a grievance. For fraud, that is right. For a complaint about a registered broker, SEBI's SCORES is the right route after the firm itself. 73 percent of people name RBI as a market regulator and 21 percent name SEBI. This table is the core of the Route step.
+
+<!-- Slide number: 8 -->
+We stay on the education side of the law
+
+| Rule today | What we do |
+| --- | --- |
+| Paid investment advice needs registration, and personal financial planning counts as advice | Name no product. Use fictional households, never a user’s own finances |
+| Regulated firms may not associate with unregistered persons who give advice or claim returns | Teach users to check registration first |
+| Price data used in education must be at least 30 days old | Use no market prices |
+| Data protection duties mostly begin in May 2027 | Follow them from day one: adults only, opt-in, easy withdrawal |
+
+Limits of current rules
+SCORES covers regulated entities only, so victims of an unregistered “guru” must go elsewhere
+Finfluencer rules work through regulated firms, so followers must judge other tipsters themselves
+Education is counted by reach, not by whether people can spot a bad offer
+Sources: SEBI (Investment Advisers) Regulations, 2013; SEBI circulars of 29 Jan 2025 and 8 May 2026; DPDP Rules, 2025. Not legal advice.
+8
+
+### Notes:
+The key boundary is investment advice. Giving advice as a paid business needs registration, and personal financial planning counts as advice. So we name no product and never assess a user's own finances. The price data rule changed in July 2026 to 30 days. Most DPDP duties start in May 2027, but we would follow them from day one. Then explain the limits on the right.
+
+<!-- Slide number: 9 -->
+Three changes can work within existing systems
+1
+One front door
+2
+Measure judgement
+3
+Carry the check further
+A shared “Where do I complain?” page
+A short test before, after and three months later
+“Check before you pay” in regional languages, through banks and self-help groups
+Builds on
+SCORES, Sachet and the 1930 helpline
+Builds on
+Reports that already count programmes and participants
+Builds on
+Awareness messages in broker apps since November 2026
+Who
+SEBI, RBI and the Home Ministry
+Who
+SEBI, NISM and programme partners
+Who
+SEBI, AMFI, exchanges and banks
+Broker-app messages: SEBI circular, 1 Oct 2026. These are the team’s proposals; no agency has endorsed them.
+9
+
+### Notes:
+No new law is needed. First, one page that sends people to the right agency. Second, report judgement alongside attendance. Third, extend the awareness messages that broker apps already carry to people who do not use broker apps.
+
+<!-- Slide number: 10 -->
+We estimate 30% fewer unsafe choices right after a session
+
+### Chart: Unsafe choices in test scenarios (assumed)
+
+| Category | Unsafe choices in test scenarios (%) |
+| --- | --- |
+| Before | 40.0 |
+| Right after | 28.0 |
+| 6 months, with reminder | 36.0 |
+| 6 months, no reminder | 40.0 |
+
+Why 30% is reasonable
+US trial: a three-minute lesson cut willingness to invest in fraudulent offers by about 40%
+Kenya: scam tips cut missed scams by about a quarter
+Effects fade, so we build in a reminder
+Training can make people distrust genuine offers, so we test those too
+What we do not claim: a 70% cut, or lower national losses. India reported ₹22,495 crore in financial cyber fraud of all types in 2025.
+Sources: Burke et al. (2022); Kubilay et al. (2023); MHA reply, Rajya Sabha, 11 Feb 2026. Chart shows planning assumptions, not results.
+10
+
+### Notes:
+This is a planning target, not a result. The 40 percent baseline is our assumption. A US trial found about a 40 percent fall in willingness to invest in fraudulent offers. A Kenyan trial found missed scams fell by about a quarter. We chose 30 percent, inside that range. The effect fades: about 10 percent after six months with a reminder, almost nothing without one. We found no study supporting 70 percent and we do not claim national losses will fall.
+
+<!-- Slide number: 11 -->
+Start small, publish the results, then scale
+1
+2
+3
+4
+Month 1
+Months 2–3
+Months 4–6
+Next stage
+Build and expert review
+Pilot with 60–100 consenting adults
+Follow-up, then publish results
+Trial with about 245 people per group
+Practical to scale
+Risks and responses
+Limits of our evidence
+Cards are cheap to copy and translate
+SEBI trainers and self-help groups already exist
+No commissions, advertising or data sales
+Mistaken for advice: clear wording, no products
+Outdated links: dated and reviewed
+Too much suspicion: genuine offers in every test
+Associations, not causes
+One member answered for each household
+The pilot tests feasibility, not the 30% target
+The timeline is a proposal. The sample size for the next stage assumes 80% power and a 5% significance level, before clustering and dropout.
+11
+
+### Notes:
+Month one is build and review. Months two and three are the feasibility pilot with 60 to 100 adults. Months four to six are follow-up and publication. The pilot tests whether this works in practice. Proving the 30 percent target needs about 245 people in each of two groups. Close with the human outcome: Sunita pauses, checks and knows whom to call.
+
+<!-- Slide number: 12 -->
+1
+Pause
+Thank you
+2
+Check
+When the next tip arrives, Sunita pauses, checks and knows whom to call.
+Divy Gauba  |  Shreyit Sinha  |  Utkarsh Rangari
+Tata Institute of Social Sciences (TISS), Mumbai
+3
+Decide
+
+### Notes:
+Invite questions. Full sources are in the project report.

@@ -1,0 +1,7382 @@
+{
+ "task1_conversion_gap": {
+  "overall": {
+   "aware": {
+    "pct": 63.06,
+    "lo": 60.18,
+    "hi": 65.94,
+    "n": 91950
+   },
+   "investor": {
+    "pct": 9.51,
+    "lo": 8.06,
+    "hi": 10.97,
+    "n": 91950
+   },
+   "aware_not_investing": {
+    "pct": 84.91,
+    "lo": 83.13,
+    "hi": 86.69,
+    "n": 66824
+   }
+  },
+  "segments": [
+   {
+    "segment": "Area",
+    "level": "Urban",
+    "n": 64237,
+    "n_aware": 50240,
+    "aware": {
+     "pct": 74.1,
+     "lo": 70.0,
+     "hi": 78.2,
+     "n": 64237
+    },
+    "investor": {
+     "pct": 15.36,
+     "lo": 12.99,
+     "hi": 17.73,
+     "n": 64237
+    },
+    "aware_not_investing": {
+     "pct": 79.27,
+     "lo": 76.92,
+     "hi": 81.63,
+     "n": 50240
+    }
+   },
+   {
+    "segment": "Area",
+    "level": "Rural",
+    "n": 27713,
+    "n_aware": 16584,
+    "aware": {
+     "pct": 55.62,
+     "lo": 53.54,
+     "hi": 57.71,
+     "n": 27713
+    },
+    "investor": {
+     "pct": 5.58,
+     "lo": 5.08,
+     "hi": 6.07,
+     "n": 27713
+    },
+    "aware_not_investing": {
+     "pct": 89.97,
+     "lo": 89.08,
+     "hi": 90.86,
+     "n": 16584
+    }
+   },
+   {
+    "segment": "NCCS",
+    "level": "A",
+    "n": 41068,
+    "n_aware": 34607,
+    "aware": {
+     "pct": 84.0,
+     "lo": 81.77,
+     "hi": 86.23,
+     "n": 41068
+    },
+    "investor": {
+     "pct": 24.04,
+     "lo": 21.31,
+     "hi": 26.77,
+     "n": 41068
+    },
+    "aware_not_investing": {
+     "pct": 71.39,
+     "lo": 68.64,
+     "hi": 74.13,
+     "n": 34607
+    }
+   },
+   {
+    "segment": "NCCS",
+    "level": "B",
+    "n": 30721,
+    "n_aware": 22069,
+    "aware": {
+     "pct": 65.96,
+     "lo": 63.23,
+     "hi": 68.69,
+     "n": 30721
+    },
+    "investor": {
+     "pct": 5.09,
+     "lo": 4.36,
+     "hi": 5.82,
+     "n": 30721
+    },
+    "aware_not_investing": {
+     "pct": 92.28,
+     "lo": 91.3,
+     "hi": 93.27,
+     "n": 22069
+    }
+   },
+   {
+    "segment": "NCCS",
+    "level": "C/D/E",
+    "n": 20161,
+    "n_aware": 10148,
+    "aware": {
+     "pct": 44.68,
+     "lo": 41.79,
+     "hi": 47.57,
+     "n": 20161
+    },
+    "investor": {
+     "pct": 2.38,
+     "lo": 1.83,
+     "hi": 2.93,
+     "n": 20161
+    },
+    "aware_not_investing": {
+     "pct": 94.67,
+     "lo": 93.54,
+     "hi": 95.81,
+     "n": 10148
+    }
+   },
+   {
+    "segment": "Education",
+    "level": "Up to 10th",
+    "n": 31376,
+    "n_aware": 17935,
+    "aware": {
+     "pct": 46.92,
+     "lo": 43.74,
+     "hi": 50.09,
+     "n": 31376
+    },
+    "investor": {
+     "pct": 3.15,
+     "lo": 2.55,
+     "hi": 3.75,
+     "n": 31376
+    },
+    "aware_not_investing": {
+     "pct": 93.29,
+     "lo": 92.24,
+     "hi": 94.34,
+     "n": 17935
+    }
+   },
+   {
+    "segment": "Education",
+    "level": "12th / some college",
+    "n": 28238,
+    "n_aware": 21164,
+    "aware": {
+     "pct": 67.8,
+     "lo": 65.35,
+     "hi": 70.25,
+     "n": 28238
+    },
+    "investor": {
+     "pct": 7.72,
+     "lo": 6.74,
+     "hi": 8.69,
+     "n": 28238
+    },
+    "aware_not_investing": {
+     "pct": 88.62,
+     "lo": 87.38,
+     "hi": 89.85,
+     "n": 21164
+    }
+   },
+   {
+    "segment": "Education",
+    "level": "Graduate",
+    "n": 25577,
+    "n_aware": 21762,
+    "aware": {
+     "pct": 80.96,
+     "lo": 78.47,
+     "hi": 83.45,
+     "n": 25577
+    },
+    "investor": {
+     "pct": 19.38,
+     "lo": 16.71,
+     "hi": 22.05,
+     "n": 25577
+    },
+    "aware_not_investing": {
+     "pct": 76.06,
+     "lo": 73.28,
+     "hi": 78.84,
+     "n": 21762
+    }
+   },
+   {
+    "segment": "Education",
+    "level": "Postgraduate",
+    "n": 6759,
+    "n_aware": 5963,
+    "aware": {
+     "pct": 86.41,
+     "lo": 84.12,
+     "hi": 88.69,
+     "n": 6759
+    },
+    "investor": {
+     "pct": 26.79,
+     "lo": 22.38,
+     "hi": 31.21,
+     "n": 6759
+    },
+    "aware_not_investing": {
+     "pct": 68.99,
+     "lo": 64.35,
+     "hi": 73.64,
+     "n": 5963
+    }
+   },
+   {
+    "segment": "Income",
+    "level": "Up to 10,000",
+    "n": 14080,
+    "n_aware": 7451,
+    "aware": {
+     "pct": 44.42,
+     "lo": 41.82,
+     "hi": 47.01,
+     "n": 14080
+    },
+    "investor": {
+     "pct": 2.55,
+     "lo": 2.14,
+     "hi": 2.96,
+     "n": 14080
+    },
+    "aware_not_investing": {
+     "pct": 94.25,
+     "lo": 93.38,
+     "hi": 95.13,
+     "n": 7451
+    }
+   },
+   {
+    "segment": "Income",
+    "level": "10,001-15,000",
+    "n": 14728,
+    "n_aware": 9532,
+    "aware": {
+     "pct": 56.13,
+     "lo": 53.25,
+     "hi": 59.01,
+     "n": 14728
+    },
+    "investor": {
+     "pct": 4.7,
+     "lo": 3.97,
+     "hi": 5.43,
+     "n": 14728
+    },
+    "aware_not_investing": {
+     "pct": 91.62,
+     "lo": 90.46,
+     "hi": 92.78,
+     "n": 9532
+    }
+   },
+   {
+    "segment": "Income",
+    "level": "15,001-20,000",
+    "n": 16569,
+    "n_aware": 11916,
+    "aware": {
+     "pct": 65.55,
+     "lo": 62.8,
+     "hi": 68.31,
+     "n": 16569
+    },
+    "investor": {
+     "pct": 7.56,
+     "lo": 6.58,
+     "hi": 8.53,
+     "n": 16569
+    },
+    "aware_not_investing": {
+     "pct": 88.47,
+     "lo": 87.1,
+     "hi": 89.84,
+     "n": 11916
+    }
+   },
+   {
+    "segment": "Income",
+    "level": "20,001-30,000",
+    "n": 16551,
+    "n_aware": 13348,
+    "aware": {
+     "pct": 76.9,
+     "lo": 74.28,
+     "hi": 79.53,
+     "n": 16551
+    },
+    "investor": {
+     "pct": 11.87,
+     "lo": 10.66,
+     "hi": 13.07,
+     "n": 16551
+    },
+    "aware_not_investing": {
+     "pct": 84.57,
+     "lo": 83.07,
+     "hi": 86.06,
+     "n": 13348
+    }
+   },
+   {
+    "segment": "Income",
+    "level": "30,001-50,000",
+    "n": 16288,
+    "n_aware": 13937,
+    "aware": {
+     "pct": 83.5,
+     "lo": 80.67,
+     "hi": 86.33,
+     "n": 16288
+    },
+    "investor": {
+     "pct": 21.31,
+     "lo": 19.03,
+     "hi": 23.58,
+     "n": 16288
+    },
+    "aware_not_investing": {
+     "pct": 74.48,
+     "lo": 72.3,
+     "hi": 76.67,
+     "n": 13937
+    }
+   },
+   {
+    "segment": "Income",
+    "level": "50,001-1,00,000",
+    "n": 6223,
+    "n_aware": 5355,
+    "aware": {
+     "pct": 83.26,
+     "lo": 77.92,
+     "hi": 88.59,
+     "n": 6223
+    },
+    "investor": {
+     "pct": 29.55,
+     "lo": 24.16,
+     "hi": 34.95,
+     "n": 6223
+    },
+    "aware_not_investing": {
+     "pct": 64.5,
+     "lo": 59.28,
+     "hi": 69.73,
+     "n": 5355
+    }
+   },
+   {
+    "segment": "Income",
+    "level": "Above 1,00,000",
+    "n": 1010,
+    "n_aware": 923,
+    "aware": {
+     "pct": 91.52,
+     "lo": 87.47,
+     "hi": 95.58,
+     "n": 1010
+    },
+    "investor": {
+     "pct": 48.53,
+     "lo": 32.19,
+     "hi": 64.88,
+     "n": 1010
+    },
+    "aware_not_investing": {
+     "pct": 46.97,
+     "lo": 30.09,
+     "hi": 63.85,
+     "n": 923
+    }
+   },
+   {
+    "segment": "Income",
+    "level": "Not disclosed",
+    "n": 6501,
+    "n_aware": 4362,
+    "aware": {
+     "pct": 58.2,
+     "lo": 53.36,
+     "hi": 63.04,
+     "n": 6501
+    },
+    "investor": {
+     "pct": 9.29,
+     "lo": 7.78,
+     "hi": 10.8,
+     "n": 6501
+    },
+    "aware_not_investing": {
+     "pct": 84.04,
+     "lo": 81.87,
+     "hi": 86.21,
+     "n": 4362
+    }
+   },
+   {
+    "segment": "Gender",
+    "level": "Male",
+    "n": 56259,
+    "n_aware": 42306,
+    "aware": {
+     "pct": 66.09,
+     "lo": 63.3,
+     "hi": 68.88,
+     "n": 56259
+    },
+    "investor": {
+     "pct": 11.27,
+     "lo": 9.64,
+     "hi": 12.89,
+     "n": 56259
+    },
+    "aware_not_investing": {
+     "pct": 82.95,
+     "lo": 81.03,
+     "hi": 84.87,
+     "n": 42306
+    }
+   },
+   {
+    "segment": "Gender",
+    "level": "Female",
+    "n": 35691,
+    "n_aware": 24518,
+    "aware": {
+     "pct": 57.97,
+     "lo": 54.38,
+     "hi": 61.56,
+     "n": 35691
+    },
+    "investor": {
+     "pct": 6.57,
+     "lo": 5.21,
+     "hi": 7.93,
+     "n": 35691
+    },
+    "aware_not_investing": {
+     "pct": 88.67,
+     "lo": 86.85,
+     "hi": 90.49,
+     "n": 24518
+    }
+   },
+   {
+    "segment": "Generation",
+    "level": "Gen Z",
+    "n": 41579,
+    "n_aware": 31132,
+    "aware": {
+     "pct": 65.51,
+     "lo": 62.63,
+     "hi": 68.39,
+     "n": 41579
+    },
+    "investor": {
+     "pct": 9.17,
+     "lo": 7.59,
+     "hi": 10.75,
+     "n": 41579
+    },
+    "aware_not_investing": {
+     "pct": 86.0,
+     "lo": 84.02,
+     "hi": 87.98,
+     "n": 31132
+    }
+   },
+   {
+    "segment": "Generation",
+    "level": "Millennials",
+    "n": 37110,
+    "n_aware": 26740,
+    "aware": {
+     "pct": 62.45,
+     "lo": 59.41,
+     "hi": 65.48,
+     "n": 37110
+    },
+    "investor": {
+     "pct": 10.58,
+     "lo": 9.07,
+     "hi": 12.1,
+     "n": 37110
+    },
+    "aware_not_investing": {
+     "pct": 83.06,
+     "lo": 81.22,
+     "hi": 84.9,
+     "n": 26740
+    }
+   },
+   {
+    "segment": "Generation",
+    "level": "Gen X",
+    "n": 11049,
+    "n_aware": 7558,
+    "aware": {
+     "pct": 57.66,
+     "lo": 53.8,
+     "hi": 61.53,
+     "n": 11049
+    },
+    "investor": {
+     "pct": 8.09,
+     "lo": 6.5,
+     "hi": 9.68,
+     "n": 11049
+    },
+    "aware_not_investing": {
+     "pct": 85.97,
+     "lo": 83.84,
+     "hi": 88.11,
+     "n": 7558
+    }
+   },
+   {
+    "segment": "Generation",
+    "level": "Silver Gen",
+    "n": 2212,
+    "n_aware": 1394,
+    "aware": {
+     "pct": 49.89,
+     "lo": 45.49,
+     "hi": 54.29,
+     "n": 2212
+    },
+    "investor": {
+     "pct": 6.03,
+     "lo": 4.64,
+     "hi": 7.43,
+     "n": 2212
+    },
+    "aware_not_investing": {
+     "pct": 87.9,
+     "lo": 85.33,
+     "hi": 90.48,
+     "n": 1394
+    }
+   },
+   {
+    "segment": "Occupation",
+    "level": "Salaried",
+    "n": 15141,
+    "n_aware": 12772,
+    "aware": {
+     "pct": 80.4,
+     "lo": 76.46,
+     "hi": 84.33,
+     "n": 15141
+    },
+    "investor": {
+     "pct": 22.9,
+     "lo": 19.43,
+     "hi": 26.38,
+     "n": 15141
+    },
+    "aware_not_investing": {
+     "pct": 71.51,
+     "lo": 68.17,
+     "hi": 74.85,
+     "n": 12772
+    }
+   },
+   {
+    "segment": "Occupation",
+    "level": "Self-employed professional",
+    "n": 2248,
+    "n_aware": 1777,
+    "aware": {
+     "pct": 73.63,
+     "lo": 68.68,
+     "hi": 78.57,
+     "n": 2248
+    },
+    "investor": {
+     "pct": 16.93,
+     "lo": 13.67,
+     "hi": 20.19,
+     "n": 2248
+    },
+    "aware_not_investing": {
+     "pct": 77.01,
+     "lo": 73.0,
+     "hi": 81.01,
+     "n": 1777
+    }
+   },
+   {
+    "segment": "Occupation",
+    "level": "Business / trade",
+    "n": 18973,
+    "n_aware": 14504,
+    "aware": {
+     "pct": 70.95,
+     "lo": 68.05,
+     "hi": 73.86,
+     "n": 18973
+    },
+    "investor": {
+     "pct": 14.74,
+     "lo": 12.81,
+     "hi": 16.67,
+     "n": 18973
+    },
+    "aware_not_investing": {
+     "pct": 79.22,
+     "lo": 77.0,
+     "hi": 81.44,
+     "n": 14504
+    }
+   },
+   {
+    "segment": "Occupation",
+    "level": "Student",
+    "n": 10037,
+    "n_aware": 8162,
+    "aware": {
+     "pct": 72.82,
+     "lo": 70.16,
+     "hi": 75.48,
+     "n": 10037
+    },
+    "investor": {
+     "pct": 8.75,
+     "lo": 7.2,
+     "hi": 10.31,
+     "n": 10037
+    },
+    "aware_not_investing": {
+     "pct": 87.98,
+     "lo": 86.04,
+     "hi": 89.91,
+     "n": 8162
+    }
+   },
+   {
+    "segment": "Occupation",
+    "level": "Skilled worker",
+    "n": 12693,
+    "n_aware": 8887,
+    "aware": {
+     "pct": 60.9,
+     "lo": 57.54,
+     "hi": 64.27,
+     "n": 12693
+    },
+    "investor": {
+     "pct": 6.3,
+     "lo": 5.39,
+     "hi": 7.2,
+     "n": 12693
+    },
+    "aware_not_investing": {
+     "pct": 89.66,
+     "lo": 88.33,
+     "hi": 90.99,
+     "n": 8887
+    }
+   },
+   {
+    "segment": "Occupation",
+    "level": "Homemaker",
+    "n": 13253,
+    "n_aware": 8748,
+    "aware": {
+     "pct": 53.71,
+     "lo": 49.78,
+     "hi": 57.64,
+     "n": 13253
+    },
+    "investor": {
+     "pct": 5.59,
+     "lo": 4.16,
+     "hi": 7.01,
+     "n": 13253
+    },
+    "aware_not_investing": {
+     "pct": 89.6,
+     "lo": 87.4,
+     "hi": 91.79,
+     "n": 8748
+    }
+   },
+   {
+    "segment": "Occupation",
+    "level": "Retired / unemployed",
+    "n": 3056,
+    "n_aware": 2179,
+    "aware": {
+     "pct": 63.39,
+     "lo": 59.36,
+     "hi": 67.42,
+     "n": 3056
+    },
+    "investor": {
+     "pct": 5.94,
+     "lo": 4.72,
+     "hi": 7.16,
+     "n": 3056
+    },
+    "aware_not_investing": {
+     "pct": 90.62,
+     "lo": 88.76,
+     "hi": 92.49,
+     "n": 2179
+    }
+   },
+   {
+    "segment": "Occupation",
+    "level": "Unskilled worker",
+    "n": 5395,
+    "n_aware": 3129,
+    "aware": {
+     "pct": 51.09,
+     "lo": 46.74,
+     "hi": 55.44,
+     "n": 5395
+    },
+    "investor": {
+     "pct": 3.22,
+     "lo": 2.26,
+     "hi": 4.18,
+     "n": 5395
+    },
+    "aware_not_investing": {
+     "pct": 93.7,
+     "lo": 92.04,
+     "hi": 95.36,
+     "n": 3129
+    }
+   },
+   {
+    "segment": "Occupation",
+    "level": "Agriculture & allied",
+    "n": 7135,
+    "n_aware": 3855,
+    "aware": {
+     "pct": 48.54,
+     "lo": 45.65,
+     "hi": 51.42,
+     "n": 7135
+    },
+    "investor": {
+     "pct": 4.39,
+     "lo": 3.72,
+     "hi": 5.06,
+     "n": 7135
+    },
+    "aware_not_investing": {
+     "pct": 90.96,
+     "lo": 89.58,
+     "hi": 92.34,
+     "n": 3855
+    }
+   },
+   {
+    "segment": "Occupation",
+    "level": "Other",
+    "n": 4019,
+    "n_aware": 2811,
+    "aware": {
+     "pct": 59.02,
+     "lo": 53.82,
+     "hi": 64.21,
+     "n": 4019
+    },
+    "investor": {
+     "pct": 4.51,
+     "lo": 3.0,
+     "hi": 6.01,
+     "n": 4019
+    },
+    "aware_not_investing": {
+     "pct": 92.37,
+     "lo": 90.13,
+     "hi": 94.6,
+     "n": 2811
+    }
+   }
+  ],
+  "published_check": [
+   {
+    "segment": "Area",
+    "level": "Urban",
+    "aware": 74.1,
+    "aware_pub": 74,
+    "investor": 15.36,
+    "investor_pub": 15
+   },
+   {
+    "segment": "Area",
+    "level": "Rural",
+    "aware": 55.62,
+    "aware_pub": 56,
+    "investor": 5.58,
+    "investor_pub": 6
+   },
+   {
+    "segment": "NCCS",
+    "level": "A",
+    "aware": 84.0,
+    "aware_pub": 84,
+    "investor": 24.04,
+    "investor_pub": 24
+   },
+   {
+    "segment": "NCCS",
+    "level": "B",
+    "aware": 65.96,
+    "aware_pub": 66,
+    "investor": 5.09,
+    "investor_pub": 5
+   },
+   {
+    "segment": "NCCS",
+    "level": "C/D/E",
+    "aware": 44.68,
+    "aware_pub": 45,
+    "investor": 2.38,
+    "investor_pub": 2
+   },
+   {
+    "segment": "Education",
+    "level": "Up to 10th",
+    "aware": 46.92,
+    "aware_pub": 47,
+    "investor": 3.15,
+    "investor_pub": 3
+   },
+   {
+    "segment": "Education",
+    "level": "12th / some college",
+    "aware": 67.8,
+    "aware_pub": 68,
+    "investor": 7.72,
+    "investor_pub": 8
+   },
+   {
+    "segment": "Education",
+    "level": "Graduate",
+    "aware": 80.96,
+    "aware_pub": 81,
+    "investor": 19.38,
+    "investor_pub": 19
+   },
+   {
+    "segment": "Education",
+    "level": "Postgraduate",
+    "aware": 86.41,
+    "aware_pub": 86,
+    "investor": 26.79,
+    "investor_pub": 27
+   },
+   {
+    "segment": "Gender",
+    "level": "Male",
+    "aware": 66.09,
+    "aware_pub": 66,
+    "investor": 11.27,
+    "investor_pub": 11
+   },
+   {
+    "segment": "Gender",
+    "level": "Female",
+    "aware": 57.97,
+    "aware_pub": 58,
+    "investor": 6.57,
+    "investor_pub": 7
+   },
+   {
+    "segment": "Generation",
+    "level": "Gen Z",
+    "aware": 65.51,
+    "aware_pub": 66,
+    "investor": 9.17,
+    "investor_pub": 9
+   },
+   {
+    "segment": "Generation",
+    "level": "Millennials",
+    "aware": 62.45,
+    "aware_pub": 62,
+    "investor": 10.58,
+    "investor_pub": 11
+   },
+   {
+    "segment": "Generation",
+    "level": "Gen X",
+    "aware": 57.66,
+    "aware_pub": 58,
+    "investor": 8.09,
+    "investor_pub": 8
+   },
+   {
+    "segment": "Generation",
+    "level": "Silver Gen",
+    "aware": 49.89,
+    "aware_pub": 50,
+    "investor": 6.03,
+    "investor_pub": 6
+   },
+   {
+    "segment": "Occupation",
+    "level": "Salaried",
+    "aware": 80.4,
+    "aware_pub": 81,
+    "investor": 22.9,
+    "investor_pub": 23
+   },
+   {
+    "segment": "Occupation",
+    "level": "Self-employed professional",
+    "aware": 73.63,
+    "aware_pub": 74,
+    "investor": 16.93,
+    "investor_pub": 17
+   },
+   {
+    "segment": "Occupation",
+    "level": "Business / trade",
+    "aware": 70.95,
+    "aware_pub": 71,
+    "investor": 14.74,
+    "investor_pub": 15
+   },
+   {
+    "segment": "Occupation",
+    "level": "Student",
+    "aware": 72.82,
+    "aware_pub": 73,
+    "investor": 8.75,
+    "investor_pub": 9
+   },
+   {
+    "segment": "Occupation",
+    "level": "Homemaker",
+    "aware": 53.71,
+    "aware_pub": 54,
+    "investor": 5.59,
+    "investor_pub": 6
+   },
+   {
+    "segment": "Occupation",
+    "level": "Retired / unemployed",
+    "aware": 63.39,
+    "aware_pub": 63,
+    "investor": 5.94,
+    "investor_pub": 6
+   },
+   {
+    "segment": "Occupation",
+    "level": "Unskilled worker",
+    "aware": 51.09,
+    "aware_pub": 51,
+    "investor": 3.22,
+    "investor_pub": 3
+   },
+   {
+    "segment": "Occupation",
+    "level": "Agriculture & allied",
+    "aware": 48.54,
+    "aware_pub": 49,
+    "investor": 4.39,
+    "investor_pub": 4
+   }
+  ],
+  "max_abs_gap_vs_published": 0.6
+ },
+ "task2_who_converts": {
+  "model": {
+   "n": 66824,
+   "clusters": 1361,
+   "mcfadden_r2": 0.1515,
+   "auc": 0.7698
+  },
+  "ame": [
+   {
+    "var": "Income",
+    "level": "10,001-15,000",
+    "ref": "Up to 10,000",
+    "ame_pp": 2.72,
+    "lo": 1.05,
+    "hi": 4.38,
+    "odds_ratio": 1.36
+   },
+   {
+    "var": "Income",
+    "level": "15,001-20,000",
+    "ref": "Up to 10,000",
+    "ame_pp": 4.24,
+    "lo": 2.45,
+    "hi": 6.03,
+    "odds_ratio": 1.57
+   },
+   {
+    "var": "Income",
+    "level": "20,001-30,000",
+    "ref": "Up to 10,000",
+    "ame_pp": 4.82,
+    "lo": 3.09,
+    "hi": 6.55,
+    "odds_ratio": 1.66
+   },
+   {
+    "var": "Income",
+    "level": "30,001-50,000",
+    "ref": "Up to 10,000",
+    "ame_pp": 8.43,
+    "lo": 6.68,
+    "hi": 10.18,
+    "odds_ratio": 2.23
+   },
+   {
+    "var": "Income",
+    "level": "50,001-1,00,000",
+    "ref": "Up to 10,000",
+    "ame_pp": 11.22,
+    "lo": 8.35,
+    "hi": 14.09,
+    "odds_ratio": 2.73
+   },
+   {
+    "var": "Income",
+    "level": "Above 1,00,000",
+    "ref": "Up to 10,000",
+    "ame_pp": 19.8,
+    "lo": 8.52,
+    "hi": 31.08,
+    "odds_ratio": 4.66
+   },
+   {
+    "var": "Income",
+    "level": "Not disclosed",
+    "ref": "Up to 10,000",
+    "ame_pp": 4.82,
+    "lo": 2.66,
+    "hi": 6.98,
+    "odds_ratio": 1.66
+   },
+   {
+    "var": "NCCS",
+    "level": "B",
+    "ref": "C/D/E",
+    "ame_pp": 1.0,
+    "lo": -0.28,
+    "hi": 2.28,
+    "odds_ratio": 1.14
+   },
+   {
+    "var": "NCCS",
+    "level": "A",
+    "ref": "C/D/E",
+    "ame_pp": 12.84,
+    "lo": 10.73,
+    "hi": 14.95,
+    "odds_ratio": 3.15
+   },
+   {
+    "var": "Education",
+    "level": "12th / some college",
+    "ref": "Up to 10th",
+    "ame_pp": 2.29,
+    "lo": 1.17,
+    "hi": 3.41,
+    "odds_ratio": 1.28
+   },
+   {
+    "var": "Education",
+    "level": "Graduate",
+    "ref": "Up to 10th",
+    "ame_pp": 8.32,
+    "lo": 6.99,
+    "hi": 9.65,
+    "odds_ratio": 2.15
+   },
+   {
+    "var": "Education",
+    "level": "Postgraduate",
+    "ref": "Up to 10th",
+    "ame_pp": 10.99,
+    "lo": 8.89,
+    "hi": 13.08,
+    "odds_ratio": 2.59
+   },
+   {
+    "var": "Area",
+    "level": "Urban",
+    "ref": "Rural",
+    "ame_pp": 5.81,
+    "lo": 3.89,
+    "hi": 7.73,
+    "odds_ratio": 1.69
+   },
+   {
+    "var": "Gender",
+    "level": "Female",
+    "ref": "Male",
+    "ame_pp": -4.89,
+    "lo": -5.85,
+    "hi": -3.94,
+    "odds_ratio": 0.63
+   },
+   {
+    "var": "Generation",
+    "level": "Millennials",
+    "ref": "Gen Z",
+    "ame_pp": 1.27,
+    "lo": 0.4,
+    "hi": 2.14,
+    "odds_ratio": 1.12
+   },
+   {
+    "var": "Generation",
+    "level": "Gen X",
+    "ref": "Gen Z",
+    "ame_pp": -0.85,
+    "lo": -2.26,
+    "hi": 0.55,
+    "odds_ratio": 0.92
+   },
+   {
+    "var": "Generation",
+    "level": "Silver Gen",
+    "ref": "Gen Z",
+    "ame_pp": -3.6,
+    "lo": -6.13,
+    "hi": -1.07,
+    "odds_ratio": 0.69
+   },
+   {
+    "var": "Risk",
+    "level": "Stable returns, minimal loss",
+    "ref": "Capital preservation",
+    "ame_pp": 1.59,
+    "lo": 0.64,
+    "hi": 2.55,
+    "odds_ratio": 1.16
+   },
+   {
+    "var": "Risk",
+    "level": "Better returns, some ups and downs",
+    "ref": "Capital preservation",
+    "ame_pp": 2.67,
+    "lo": 1.29,
+    "hi": 4.06,
+    "odds_ratio": 1.27
+   },
+   {
+    "var": "Risk",
+    "level": "High returns, high risk",
+    "ref": "Capital preservation",
+    "ame_pp": 6.71,
+    "lo": 4.57,
+    "hi": 8.85,
+    "odds_ratio": 1.75
+   }
+  ],
+  "base_rate": {
+   "pct": 15.09,
+   "lo": 13.31,
+   "hi": 16.87,
+   "n": 66824
+  },
+  "clusters_rural": 969,
+  "clusters_urban": 392,
+  "sens_drop_not_disclosed": {
+   "model": {
+    "n": 62462,
+    "clusters": 1351,
+    "mcfadden_r2": 0.152,
+    "auc": 0.7697
+   },
+   "ame": [
+    {
+     "var": "Income",
+     "level": "10,001-15,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 2.69,
+     "lo": 1.04,
+     "hi": 4.34,
+     "odds_ratio": 1.35
+    },
+    {
+     "var": "Income",
+     "level": "15,001-20,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 4.23,
+     "lo": 2.44,
+     "hi": 6.01,
+     "odds_ratio": 1.57
+    },
+    {
+     "var": "Income",
+     "level": "20,001-30,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 4.83,
+     "lo": 3.1,
+     "hi": 6.55,
+     "odds_ratio": 1.66
+    },
+    {
+     "var": "Income",
+     "level": "30,001-50,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 8.47,
+     "lo": 6.7,
+     "hi": 10.24,
+     "odds_ratio": 2.25
+    },
+    {
+     "var": "Income",
+     "level": "50,001-1,00,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 11.36,
+     "lo": 8.4,
+     "hi": 14.31,
+     "odds_ratio": 2.77
+    },
+    {
+     "var": "Income",
+     "level": "Above 1,00,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 20.11,
+     "lo": 8.57,
+     "hi": 31.65,
+     "odds_ratio": 4.76
+    },
+    {
+     "var": "NCCS",
+     "level": "B",
+     "ref": "C/D/E",
+     "ame_pp": 0.88,
+     "lo": -0.51,
+     "hi": 2.26,
+     "odds_ratio": 1.12
+    },
+    {
+     "var": "NCCS",
+     "level": "A",
+     "ref": "C/D/E",
+     "ame_pp": 12.5,
+     "lo": 10.25,
+     "hi": 14.75,
+     "odds_ratio": 3.05
+    },
+    {
+     "var": "Education",
+     "level": "12th / some college",
+     "ref": "Up to 10th",
+     "ame_pp": 2.64,
+     "lo": 1.48,
+     "hi": 3.79,
+     "odds_ratio": 1.33
+    },
+    {
+     "var": "Education",
+     "level": "Graduate",
+     "ref": "Up to 10th",
+     "ame_pp": 8.3,
+     "lo": 6.93,
+     "hi": 9.66,
+     "odds_ratio": 2.15
+    },
+    {
+     "var": "Education",
+     "level": "Postgraduate",
+     "ref": "Up to 10th",
+     "ame_pp": 10.56,
+     "lo": 8.46,
+     "hi": 12.65,
+     "odds_ratio": 2.53
+    },
+    {
+     "var": "Area",
+     "level": "Urban",
+     "ref": "Rural",
+     "ame_pp": 5.99,
+     "lo": 4.02,
+     "hi": 7.96,
+     "odds_ratio": 1.72
+    },
+    {
+     "var": "Gender",
+     "level": "Female",
+     "ref": "Male",
+     "ame_pp": -4.58,
+     "lo": -5.55,
+     "hi": -3.62,
+     "odds_ratio": 0.65
+    },
+    {
+     "var": "Generation",
+     "level": "Millennials",
+     "ref": "Gen Z",
+     "ame_pp": 1.4,
+     "lo": 0.52,
+     "hi": 2.28,
+     "odds_ratio": 1.13
+    },
+    {
+     "var": "Generation",
+     "level": "Gen X",
+     "ref": "Gen Z",
+     "ame_pp": -0.42,
+     "lo": -1.85,
+     "hi": 1.01,
+     "odds_ratio": 0.96
+    },
+    {
+     "var": "Generation",
+     "level": "Silver Gen",
+     "ref": "Gen Z",
+     "ame_pp": -3.48,
+     "lo": -6.1,
+     "hi": -0.87,
+     "odds_ratio": 0.7
+    },
+    {
+     "var": "Risk",
+     "level": "Stable returns, minimal loss",
+     "ref": "Capital preservation",
+     "ame_pp": 1.45,
+     "lo": 0.42,
+     "hi": 2.49,
+     "odds_ratio": 1.15
+    },
+    {
+     "var": "Risk",
+     "level": "Better returns, some ups and downs",
+     "ref": "Capital preservation",
+     "ame_pp": 2.26,
+     "lo": 0.81,
+     "hi": 3.71,
+     "odds_ratio": 1.23
+    },
+    {
+     "var": "Risk",
+     "level": "High returns, high risk",
+     "ref": "Capital preservation",
+     "ame_pp": 6.9,
+     "lo": 4.7,
+     "hi": 9.1,
+     "odds_ratio": 1.78
+    }
+   ]
+  },
+  "n_not_disclosed": 4362,
+  "sens_without_nccs": {
+   "model": {
+    "n": 66824,
+    "clusters": 1361,
+    "mcfadden_r2": 0.1261,
+    "auc": 0.7464
+   },
+   "ame": [
+    {
+     "var": "Income",
+     "level": "10,001-15,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 2.87,
+     "lo": 1.44,
+     "hi": 4.29,
+     "odds_ratio": 1.44
+    },
+    {
+     "var": "Income",
+     "level": "15,001-20,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 5.36,
+     "lo": 3.77,
+     "hi": 6.96,
+     "odds_ratio": 1.86
+    },
+    {
+     "var": "Income",
+     "level": "20,001-30,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 7.31,
+     "lo": 5.49,
+     "hi": 9.13,
+     "odds_ratio": 2.21
+    },
+    {
+     "var": "Income",
+     "level": "30,001-50,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 12.96,
+     "lo": 11.17,
+     "hi": 14.76,
+     "odds_ratio": 3.37
+    },
+    {
+     "var": "Income",
+     "level": "50,001-1,00,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 17.14,
+     "lo": 14.14,
+     "hi": 20.13,
+     "odds_ratio": 4.37
+    },
+    {
+     "var": "Income",
+     "level": "Above 1,00,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 27.41,
+     "lo": 14.89,
+     "hi": 39.92,
+     "odds_ratio": 7.53
+    },
+    {
+     "var": "Income",
+     "level": "Not disclosed",
+     "ref": "Up to 10,000",
+     "ame_pp": 7.36,
+     "lo": 5.3,
+     "hi": 9.41,
+     "odds_ratio": 2.22
+    },
+    {
+     "var": "Education",
+     "level": "12th / some college",
+     "ref": "Up to 10th",
+     "ame_pp": 4.18,
+     "lo": 3.09,
+     "hi": 5.27,
+     "odds_ratio": 1.64
+    },
+    {
+     "var": "Education",
+     "level": "Graduate",
+     "ref": "Up to 10th",
+     "ame_pp": 13.67,
+     "lo": 12.31,
+     "hi": 15.03,
+     "odds_ratio": 3.45
+    },
+    {
+     "var": "Education",
+     "level": "Postgraduate",
+     "ref": "Up to 10th",
+     "ame_pp": 17.54,
+     "lo": 15.17,
+     "hi": 19.92,
+     "odds_ratio": 4.37
+    },
+    {
+     "var": "Area",
+     "level": "Urban",
+     "ref": "Rural",
+     "ame_pp": 6.99,
+     "lo": 5.21,
+     "hi": 8.77,
+     "odds_ratio": 1.85
+    },
+    {
+     "var": "Gender",
+     "level": "Female",
+     "ref": "Male",
+     "ame_pp": -5.88,
+     "lo": -6.9,
+     "hi": -4.87,
+     "odds_ratio": 0.58
+    },
+    {
+     "var": "Generation",
+     "level": "Millennials",
+     "ref": "Gen Z",
+     "ame_pp": 2.56,
+     "lo": 1.62,
+     "hi": 3.5,
+     "odds_ratio": 1.25
+    },
+    {
+     "var": "Generation",
+     "level": "Gen X",
+     "ref": "Gen Z",
+     "ame_pp": 0.43,
+     "lo": -1.08,
+     "hi": 1.95,
+     "odds_ratio": 1.04
+    },
+    {
+     "var": "Generation",
+     "level": "Silver Gen",
+     "ref": "Gen Z",
+     "ame_pp": -2.02,
+     "lo": -4.85,
+     "hi": 0.81,
+     "odds_ratio": 0.82
+    },
+    {
+     "var": "Risk",
+     "level": "Stable returns, minimal loss",
+     "ref": "Capital preservation",
+     "ame_pp": 2.09,
+     "lo": 1.11,
+     "hi": 3.07,
+     "odds_ratio": 1.21
+    },
+    {
+     "var": "Risk",
+     "level": "Better returns, some ups and downs",
+     "ref": "Capital preservation",
+     "ame_pp": 3.11,
+     "lo": 1.7,
+     "hi": 4.53,
+     "odds_ratio": 1.32
+    },
+    {
+     "var": "Risk",
+     "level": "High returns, high risk",
+     "ref": "Capital preservation",
+     "ame_pp": 6.99,
+     "lo": 4.79,
+     "hi": 9.2,
+     "odds_ratio": 1.77
+    }
+   ]
+  },
+  "check_vs_statsmodels": {
+   "max_abs_coef_diff": 1.1546319456101628e-14,
+   "max_rel_se_diff": 0.00014968267607162744
+  }
+ },
+ "task3_knowledge_trust": {
+  "n_aware": 43121,
+  "n_investors": 21300,
+  "investor_rate_among_aware": {
+   "pct": 14.23,
+   "lo": 13.03,
+   "hi": 15.43,
+   "n": 43121
+  },
+  "aware_share_of_noninvestors_main": {
+   "pct": 63.32,
+   "lo": 60.96,
+   "hi": 65.67,
+   "n": 32057
+  },
+  "aware_share_of_noninvestors_listing": {
+   "pct": 59.18,
+   "lo": 56.51,
+   "hi": 61.84,
+   "n": 79050
+  },
+  "descriptives": [
+   {
+    "var": "Knowledge",
+    "level": "Low",
+    "investors": {
+     "pct": 64.56,
+     "lo": 60.7,
+     "hi": 68.41,
+     "n": 21300
+    },
+    "aware_noninvestors": {
+     "pct": 72.78,
+     "lo": 70.88,
+     "hi": 74.69,
+     "n": 21821
+    }
+   },
+   {
+    "var": "Knowledge",
+    "level": "Medium",
+    "investors": {
+     "pct": 22.56,
+     "lo": 19.4,
+     "hi": 25.73,
+     "n": 21300
+    },
+    "aware_noninvestors": {
+     "pct": 24.21,
+     "lo": 22.45,
+     "hi": 25.97,
+     "n": 21821
+    }
+   },
+   {
+    "var": "Knowledge",
+    "level": "High",
+    "investors": {
+     "pct": 12.88,
+     "lo": 11.61,
+     "hi": 14.14,
+     "n": 21300
+    },
+    "aware_noninvestors": {
+     "pct": 3.01,
+     "lo": 2.4,
+     "hi": 3.61,
+     "n": 21821
+    }
+   },
+   {
+    "var": "SEBI named",
+    "level": "No",
+    "investors": {
+     "pct": 52.97,
+     "lo": 49.58,
+     "hi": 56.35,
+     "n": 21300
+    },
+    "aware_noninvestors": {
+     "pct": 75.28,
+     "lo": 73.7,
+     "hi": 76.86,
+     "n": 21821
+    }
+   },
+   {
+    "var": "SEBI named",
+    "level": "Yes",
+    "investors": {
+     "pct": 47.03,
+     "lo": 43.65,
+     "hi": 50.42,
+     "n": 21300
+    },
+    "aware_noninvestors": {
+     "pct": 24.72,
+     "lo": 23.14,
+     "hi": 26.3,
+     "n": 21821
+    }
+   },
+   {
+    "var": "Well regulated",
+    "level": "Neutral / disagree",
+    "investors": {
+     "pct": 14.6,
+     "lo": 12.86,
+     "hi": 16.35,
+     "n": 21300
+    },
+    "aware_noninvestors": {
+     "pct": 22.21,
+     "lo": 20.81,
+     "hi": 23.61,
+     "n": 21821
+    }
+   },
+   {
+    "var": "Well regulated",
+    "level": "Agree",
+    "investors": {
+     "pct": 83.12,
+     "lo": 81.14,
+     "hi": 85.1,
+     "n": 21300
+    },
+    "aware_noninvestors": {
+     "pct": 66.77,
+     "lo": 64.88,
+     "hi": 68.67,
+     "n": 21821
+    }
+   },
+   {
+    "var": "Well regulated",
+    "level": "Don't know",
+    "investors": {
+     "pct": 2.27,
+     "lo": 1.62,
+     "hi": 2.92,
+     "n": 21300
+    },
+    "aware_noninvestors": {
+     "pct": 11.02,
+     "lo": 9.88,
+     "hi": 12.15,
+     "n": 21821
+    }
+   },
+   {
+    "var": "Accessible",
+    "level": "Neutral / disagree",
+    "investors": {
+     "pct": 13.99,
+     "lo": 12.32,
+     "hi": 15.66,
+     "n": 21300
+    },
+    "aware_noninvestors": {
+     "pct": 22.88,
+     "lo": 21.5,
+     "hi": 24.26,
+     "n": 21821
+    }
+   },
+   {
+    "var": "Accessible",
+    "level": "Agree",
+    "investors": {
+     "pct": 84.06,
+     "lo": 82.21,
+     "hi": 85.92,
+     "n": 21300
+    },
+    "aware_noninvestors": {
+     "pct": 66.98,
+     "lo": 65.1,
+     "hi": 68.87,
+     "n": 21821
+    }
+   },
+   {
+    "var": "Accessible",
+    "level": "Don't know",
+    "investors": {
+     "pct": 1.95,
+     "lo": 1.41,
+     "hi": 2.49,
+     "n": 21300
+    },
+    "aware_noninvestors": {
+     "pct": 10.13,
+     "lo": 9.01,
+     "hi": 11.25,
+     "n": 21821
+    }
+   },
+   {
+    "var": "Inflation item",
+    "level": "Not correct",
+    "investors": {
+     "pct": 60.19,
+     "lo": 56.54,
+     "hi": 63.83,
+     "n": 21300
+    },
+    "aware_noninvestors": {
+     "pct": 64.73,
+     "lo": 62.63,
+     "hi": 66.83,
+     "n": 21821
+    }
+   },
+   {
+    "var": "Inflation item",
+    "level": "Correct",
+    "investors": {
+     "pct": 39.81,
+     "lo": 36.17,
+     "hi": 43.46,
+     "n": 21300
+    },
+    "aware_noninvestors": {
+     "pct": 35.27,
+     "lo": 33.17,
+     "hi": 37.37,
+     "n": 21821
+    }
+   }
+  ],
+  "models": {
+   "M0 household profile only": {
+    "n": 43121,
+    "clusters": 1361,
+    "mcfadden_r2": 0.1681,
+    "auc": 0.7871,
+    "ame": [
+     {
+      "var": "Income",
+      "level": "10,001-15,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 2.42,
+      "lo": 0.99,
+      "hi": 3.85,
+      "odds_ratio": 1.35
+     },
+     {
+      "var": "Income",
+      "level": "15,001-20,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 4.16,
+      "lo": 2.2,
+      "hi": 6.13,
+      "odds_ratio": 1.62
+     },
+     {
+      "var": "Income",
+      "level": "20,001-30,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 5.95,
+      "lo": 3.89,
+      "hi": 8.0,
+      "odds_ratio": 1.92
+     },
+     {
+      "var": "Income",
+      "level": "30,001-50,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 6.86,
+      "lo": 4.76,
+      "hi": 8.97,
+      "odds_ratio": 2.08
+     },
+     {
+      "var": "Income",
+      "level": "50,001-1,00,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 10.19,
+      "lo": 7.54,
+      "hi": 12.84,
+      "odds_ratio": 2.72
+     },
+     {
+      "var": "Income",
+      "level": "Above 1,00,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 17.13,
+      "lo": 12.47,
+      "hi": 21.79,
+      "odds_ratio": 4.37
+     },
+     {
+      "var": "Income",
+      "level": "Not disclosed",
+      "ref": "Up to 10,000",
+      "ame_pp": 6.66,
+      "lo": 3.84,
+      "hi": 9.48,
+      "odds_ratio": 2.04
+     },
+     {
+      "var": "NCCS",
+      "level": "B",
+      "ref": "C/D/E",
+      "ame_pp": 2.79,
+      "lo": 1.96,
+      "hi": 3.61,
+      "odds_ratio": 1.53
+     },
+     {
+      "var": "NCCS",
+      "level": "A",
+      "ref": "C/D/E",
+      "ame_pp": 15.86,
+      "lo": 14.37,
+      "hi": 17.35,
+      "odds_ratio": 4.74
+     },
+     {
+      "var": "Education",
+      "level": "12th / some college",
+      "ref": "Up to 10th",
+      "ame_pp": 1.37,
+      "lo": 0.35,
+      "hi": 2.39,
+      "odds_ratio": 1.16
+     },
+     {
+      "var": "Education",
+      "level": "Graduate",
+      "ref": "Up to 10th",
+      "ame_pp": 4.48,
+      "lo": 3.25,
+      "hi": 5.7,
+      "odds_ratio": 1.54
+     },
+     {
+      "var": "Education",
+      "level": "Postgraduate",
+      "ref": "Up to 10th",
+      "ame_pp": 4.18,
+      "lo": 2.17,
+      "hi": 6.18,
+      "odds_ratio": 1.5
+     },
+     {
+      "var": "Area",
+      "level": "Urban",
+      "ref": "Rural",
+      "ame_pp": 6.48,
+      "lo": 4.8,
+      "hi": 8.15,
+      "odds_ratio": 1.86
+     },
+     {
+      "var": "Gender",
+      "level": "Female",
+      "ref": "Male",
+      "ame_pp": -8.01,
+      "lo": -9.21,
+      "hi": -6.8,
+      "odds_ratio": 0.43
+     },
+     {
+      "var": "Generation",
+      "level": "Millennials",
+      "ref": "Gen Z",
+      "ame_pp": 0.88,
+      "lo": 0.09,
+      "hi": 1.68,
+      "odds_ratio": 1.09
+     },
+     {
+      "var": "Generation",
+      "level": "Gen X",
+      "ref": "Gen Z",
+      "ame_pp": -0.96,
+      "lo": -2.0,
+      "hi": 0.07,
+      "odds_ratio": 0.91
+     },
+     {
+      "var": "Generation",
+      "level": "Silver Gen",
+      "ref": "Gen Z",
+      "ame_pp": -6.1,
+      "lo": -7.85,
+      "hi": -4.34,
+      "odds_ratio": 0.48
+     },
+     {
+      "var": "Risk",
+      "level": "Stable returns, minimal loss",
+      "ref": "Capital preservation",
+      "ame_pp": 1.75,
+      "lo": 0.66,
+      "hi": 2.84,
+      "odds_ratio": 1.19
+     },
+     {
+      "var": "Risk",
+      "level": "Better returns, some ups and downs",
+      "ref": "Capital preservation",
+      "ame_pp": 3.74,
+      "lo": 2.14,
+      "hi": 5.35,
+      "odds_ratio": 1.43
+     },
+     {
+      "var": "Risk",
+      "level": "High returns, high risk",
+      "ref": "Capital preservation",
+      "ame_pp": 6.35,
+      "lo": 4.24,
+      "hi": 8.47,
+      "odds_ratio": 1.77
+     }
+    ]
+   },
+   "M1 + knowledge": {
+    "n": 43121,
+    "clusters": 1361,
+    "mcfadden_r2": 0.1824,
+    "auc": 0.7934,
+    "ame": [
+     {
+      "var": "Income",
+      "level": "10,001-15,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 2.47,
+      "lo": 1.04,
+      "hi": 3.9,
+      "odds_ratio": 1.36
+     },
+     {
+      "var": "Income",
+      "level": "15,001-20,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 4.27,
+      "lo": 2.29,
+      "hi": 6.25,
+      "odds_ratio": 1.65
+     },
+     {
+      "var": "Income",
+      "level": "20,001-30,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 5.93,
+      "lo": 3.87,
+      "hi": 8.0,
+      "odds_ratio": 1.94
+     },
+     {
+      "var": "Income",
+      "level": "30,001-50,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 6.75,
+      "lo": 4.64,
+      "hi": 8.87,
+      "odds_ratio": 2.09
+     },
+     {
+      "var": "Income",
+      "level": "50,001-1,00,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 9.8,
+      "lo": 7.24,
+      "hi": 12.35,
+      "odds_ratio": 2.69
+     },
+     {
+      "var": "Income",
+      "level": "Above 1,00,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 16.39,
+      "lo": 11.72,
+      "hi": 21.05,
+      "odds_ratio": 4.28
+     },
+     {
+      "var": "Income",
+      "level": "Not disclosed",
+      "ref": "Up to 10,000",
+      "ame_pp": 6.5,
+      "lo": 3.8,
+      "hi": 9.19,
+      "odds_ratio": 2.04
+     },
+     {
+      "var": "NCCS",
+      "level": "B",
+      "ref": "C/D/E",
+      "ame_pp": 2.9,
+      "lo": 2.07,
+      "hi": 3.73,
+      "odds_ratio": 1.56
+     },
+     {
+      "var": "NCCS",
+      "level": "A",
+      "ref": "C/D/E",
+      "ame_pp": 15.57,
+      "lo": 14.1,
+      "hi": 17.04,
+      "odds_ratio": 4.75
+     },
+     {
+      "var": "Education",
+      "level": "12th / some college",
+      "ref": "Up to 10th",
+      "ame_pp": 1.36,
+      "lo": 0.34,
+      "hi": 2.39,
+      "odds_ratio": 1.16
+     },
+     {
+      "var": "Education",
+      "level": "Graduate",
+      "ref": "Up to 10th",
+      "ame_pp": 4.22,
+      "lo": 2.99,
+      "hi": 5.46,
+      "odds_ratio": 1.52
+     },
+     {
+      "var": "Education",
+      "level": "Postgraduate",
+      "ref": "Up to 10th",
+      "ame_pp": 2.9,
+      "lo": 1.05,
+      "hi": 4.75,
+      "odds_ratio": 1.34
+     },
+     {
+      "var": "Area",
+      "level": "Urban",
+      "ref": "Rural",
+      "ame_pp": 6.05,
+      "lo": 4.39,
+      "hi": 7.7,
+      "odds_ratio": 1.81
+     },
+     {
+      "var": "Gender",
+      "level": "Female",
+      "ref": "Male",
+      "ame_pp": -7.5,
+      "lo": -8.7,
+      "hi": -6.3,
+      "odds_ratio": 0.45
+     },
+     {
+      "var": "Generation",
+      "level": "Millennials",
+      "ref": "Gen Z",
+      "ame_pp": 0.98,
+      "lo": 0.21,
+      "hi": 1.76,
+      "odds_ratio": 1.1
+     },
+     {
+      "var": "Generation",
+      "level": "Gen X",
+      "ref": "Gen Z",
+      "ame_pp": -0.72,
+      "lo": -1.75,
+      "hi": 0.31,
+      "odds_ratio": 0.93
+     },
+     {
+      "var": "Generation",
+      "level": "Silver Gen",
+      "ref": "Gen Z",
+      "ame_pp": -5.83,
+      "lo": -7.6,
+      "hi": -4.07,
+      "odds_ratio": 0.49
+     },
+     {
+      "var": "Risk",
+      "level": "Stable returns, minimal loss",
+      "ref": "Capital preservation",
+      "ame_pp": 2.06,
+      "lo": 0.97,
+      "hi": 3.15,
+      "odds_ratio": 1.24
+     },
+     {
+      "var": "Risk",
+      "level": "Better returns, some ups and downs",
+      "ref": "Capital preservation",
+      "ame_pp": 4.14,
+      "lo": 2.55,
+      "hi": 5.74,
+      "odds_ratio": 1.5
+     },
+     {
+      "var": "Risk",
+      "level": "High returns, high risk",
+      "ref": "Capital preservation",
+      "ame_pp": 6.55,
+      "lo": 4.44,
+      "hi": 8.66,
+      "odds_ratio": 1.83
+     },
+     {
+      "var": "Knowledge",
+      "level": "Medium",
+      "ref": "Low",
+      "ame_pp": -0.78,
+      "lo": -2.04,
+      "hi": 0.48,
+      "odds_ratio": 0.92
+     },
+     {
+      "var": "Knowledge",
+      "level": "High",
+      "ref": "Low",
+      "ame_pp": 17.11,
+      "lo": 14.51,
+      "hi": 19.7,
+      "odds_ratio": 3.56
+     }
+    ]
+   },
+   "M2 + SEBI named": {
+    "n": 43121,
+    "clusters": 1361,
+    "mcfadden_r2": 0.1812,
+    "auc": 0.7953,
+    "ame": [
+     {
+      "var": "Income",
+      "level": "10,001-15,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 2.39,
+      "lo": 0.94,
+      "hi": 3.85,
+      "odds_ratio": 1.34
+     },
+     {
+      "var": "Income",
+      "level": "15,001-20,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 4.04,
+      "lo": 2.06,
+      "hi": 6.01,
+      "odds_ratio": 1.6
+     },
+     {
+      "var": "Income",
+      "level": "20,001-30,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 5.78,
+      "lo": 3.69,
+      "hi": 7.88,
+      "odds_ratio": 1.89
+     },
+     {
+      "var": "Income",
+      "level": "30,001-50,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 6.51,
+      "lo": 4.38,
+      "hi": 8.64,
+      "odds_ratio": 2.02
+     },
+     {
+      "var": "Income",
+      "level": "50,001-1,00,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 9.45,
+      "lo": 6.85,
+      "hi": 12.06,
+      "odds_ratio": 2.58
+     },
+     {
+      "var": "Income",
+      "level": "Above 1,00,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 15.57,
+      "lo": 11.05,
+      "hi": 20.09,
+      "odds_ratio": 4.0
+     },
+     {
+      "var": "Income",
+      "level": "Not disclosed",
+      "ref": "Up to 10,000",
+      "ame_pp": 6.31,
+      "lo": 3.65,
+      "hi": 8.97,
+      "odds_ratio": 1.98
+     },
+     {
+      "var": "NCCS",
+      "level": "B",
+      "ref": "C/D/E",
+      "ame_pp": 2.7,
+      "lo": 1.87,
+      "hi": 3.53,
+      "odds_ratio": 1.51
+     },
+     {
+      "var": "NCCS",
+      "level": "A",
+      "ref": "C/D/E",
+      "ame_pp": 15.45,
+      "lo": 13.98,
+      "hi": 16.91,
+      "odds_ratio": 4.62
+     },
+     {
+      "var": "Education",
+      "level": "12th / some college",
+      "ref": "Up to 10th",
+      "ame_pp": 1.05,
+      "lo": -0.01,
+      "hi": 2.11,
+      "odds_ratio": 1.12
+     },
+     {
+      "var": "Education",
+      "level": "Graduate",
+      "ref": "Up to 10th",
+      "ame_pp": 3.57,
+      "lo": 2.34,
+      "hi": 4.81,
+      "odds_ratio": 1.42
+     },
+     {
+      "var": "Education",
+      "level": "Postgraduate",
+      "ref": "Up to 10th",
+      "ame_pp": 2.98,
+      "lo": 1.11,
+      "hi": 4.84,
+      "odds_ratio": 1.35
+     },
+     {
+      "var": "Area",
+      "level": "Urban",
+      "ref": "Rural",
+      "ame_pp": 6.22,
+      "lo": 4.52,
+      "hi": 7.92,
+      "odds_ratio": 1.83
+     },
+     {
+      "var": "Gender",
+      "level": "Female",
+      "ref": "Male",
+      "ame_pp": -7.38,
+      "lo": -8.6,
+      "hi": -6.16,
+      "odds_ratio": 0.45
+     },
+     {
+      "var": "Generation",
+      "level": "Millennials",
+      "ref": "Gen Z",
+      "ame_pp": 0.95,
+      "lo": 0.18,
+      "hi": 1.72,
+      "odds_ratio": 1.1
+     },
+     {
+      "var": "Generation",
+      "level": "Gen X",
+      "ref": "Gen Z",
+      "ame_pp": -1.12,
+      "lo": -2.16,
+      "hi": -0.09,
+      "odds_ratio": 0.89
+     },
+     {
+      "var": "Generation",
+      "level": "Silver Gen",
+      "ref": "Gen Z",
+      "ame_pp": -6.24,
+      "lo": -8.02,
+      "hi": -4.47,
+      "odds_ratio": 0.47
+     },
+     {
+      "var": "Risk",
+      "level": "Stable returns, minimal loss",
+      "ref": "Capital preservation",
+      "ame_pp": 1.3,
+      "lo": 0.2,
+      "hi": 2.4,
+      "odds_ratio": 1.14
+     },
+     {
+      "var": "Risk",
+      "level": "Better returns, some ups and downs",
+      "ref": "Capital preservation",
+      "ame_pp": 3.12,
+      "lo": 1.52,
+      "hi": 4.72,
+      "odds_ratio": 1.35
+     },
+     {
+      "var": "Risk",
+      "level": "High returns, high risk",
+      "ref": "Capital preservation",
+      "ame_pp": 5.38,
+      "lo": 3.36,
+      "hi": 7.4,
+      "odds_ratio": 1.64
+     },
+     {
+      "var": "SEBI named",
+      "level": "Yes",
+      "ref": "No",
+      "ame_pp": 7.4,
+      "lo": 6.12,
+      "hi": 8.69,
+      "odds_ratio": 1.96
+     }
+    ]
+   },
+   "M3 + market perceptions": {
+    "n": 43121,
+    "clusters": 1361,
+    "mcfadden_r2": 0.187,
+    "auc": 0.8004,
+    "ame": [
+     {
+      "var": "Income",
+      "level": "10,001-15,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 2.52,
+      "lo": 1.04,
+      "hi": 4.01,
+      "odds_ratio": 1.36
+     },
+     {
+      "var": "Income",
+      "level": "15,001-20,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 3.96,
+      "lo": 1.93,
+      "hi": 5.99,
+      "odds_ratio": 1.59
+     },
+     {
+      "var": "Income",
+      "level": "20,001-30,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 5.49,
+      "lo": 3.41,
+      "hi": 7.56,
+      "odds_ratio": 1.84
+     },
+     {
+      "var": "Income",
+      "level": "30,001-50,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 6.2,
+      "lo": 4.08,
+      "hi": 8.31,
+      "odds_ratio": 1.96
+     },
+     {
+      "var": "Income",
+      "level": "50,001-1,00,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 9.26,
+      "lo": 6.74,
+      "hi": 11.78,
+      "odds_ratio": 2.54
+     },
+     {
+      "var": "Income",
+      "level": "Above 1,00,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 17.27,
+      "lo": 12.6,
+      "hi": 21.94,
+      "odds_ratio": 4.48
+     },
+     {
+      "var": "Income",
+      "level": "Not disclosed",
+      "ref": "Up to 10,000",
+      "ame_pp": 7.52,
+      "lo": 4.71,
+      "hi": 10.34,
+      "odds_ratio": 2.2
+     },
+     {
+      "var": "NCCS",
+      "level": "B",
+      "ref": "C/D/E",
+      "ame_pp": 2.49,
+      "lo": 1.63,
+      "hi": 3.35,
+      "odds_ratio": 1.45
+     },
+     {
+      "var": "NCCS",
+      "level": "A",
+      "ref": "C/D/E",
+      "ame_pp": 15.02,
+      "lo": 13.56,
+      "hi": 16.48,
+      "odds_ratio": 4.44
+     },
+     {
+      "var": "Education",
+      "level": "12th / some college",
+      "ref": "Up to 10th",
+      "ame_pp": 1.48,
+      "lo": 0.44,
+      "hi": 2.52,
+      "odds_ratio": 1.17
+     },
+     {
+      "var": "Education",
+      "level": "Graduate",
+      "ref": "Up to 10th",
+      "ame_pp": 4.49,
+      "lo": 3.27,
+      "hi": 5.71,
+      "odds_ratio": 1.56
+     },
+     {
+      "var": "Education",
+      "level": "Postgraduate",
+      "ref": "Up to 10th",
+      "ame_pp": 4.45,
+      "lo": 2.66,
+      "hi": 6.23,
+      "odds_ratio": 1.55
+     },
+     {
+      "var": "Area",
+      "level": "Urban",
+      "ref": "Rural",
+      "ame_pp": 5.98,
+      "lo": 4.3,
+      "hi": 7.66,
+      "odds_ratio": 1.79
+     },
+     {
+      "var": "Gender",
+      "level": "Female",
+      "ref": "Male",
+      "ame_pp": -7.74,
+      "lo": -8.94,
+      "hi": -6.55,
+      "odds_ratio": 0.43
+     },
+     {
+      "var": "Generation",
+      "level": "Millennials",
+      "ref": "Gen Z",
+      "ame_pp": 0.99,
+      "lo": 0.23,
+      "hi": 1.76,
+      "odds_ratio": 1.1
+     },
+     {
+      "var": "Generation",
+      "level": "Gen X",
+      "ref": "Gen Z",
+      "ame_pp": -1.01,
+      "lo": -2.05,
+      "hi": 0.03,
+      "odds_ratio": 0.9
+     },
+     {
+      "var": "Generation",
+      "level": "Silver Gen",
+      "ref": "Gen Z",
+      "ame_pp": -5.54,
+      "lo": -7.39,
+      "hi": -3.7,
+      "odds_ratio": 0.52
+     },
+     {
+      "var": "Risk",
+      "level": "Stable returns, minimal loss",
+      "ref": "Capital preservation",
+      "ame_pp": 1.73,
+      "lo": 0.66,
+      "hi": 2.79,
+      "odds_ratio": 1.19
+     },
+     {
+      "var": "Risk",
+      "level": "Better returns, some ups and downs",
+      "ref": "Capital preservation",
+      "ame_pp": 3.95,
+      "lo": 2.35,
+      "hi": 5.56,
+      "odds_ratio": 1.47
+     },
+     {
+      "var": "Risk",
+      "level": "High returns, high risk",
+      "ref": "Capital preservation",
+      "ame_pp": 6.26,
+      "lo": 4.21,
+      "hi": 8.32,
+      "odds_ratio": 1.78
+     },
+     {
+      "var": "Well regulated",
+      "level": "Agree",
+      "ref": "Neutral / disagree",
+      "ame_pp": 3.99,
+      "lo": 3.06,
+      "hi": 4.91,
+      "odds_ratio": 1.5
+     },
+     {
+      "var": "Well regulated",
+      "level": "Don't know",
+      "ref": "Neutral / disagree",
+      "ame_pp": -3.55,
+      "lo": -5.15,
+      "hi": -1.96,
+      "odds_ratio": 0.63
+     },
+     {
+      "var": "Accessible",
+      "level": "Agree",
+      "ref": "Neutral / disagree",
+      "ame_pp": 4.47,
+      "lo": 3.56,
+      "hi": 5.39,
+      "odds_ratio": 1.59
+     },
+     {
+      "var": "Accessible",
+      "level": "Don't know",
+      "ref": "Neutral / disagree",
+      "ame_pp": -3.18,
+      "lo": -4.58,
+      "hi": -1.78,
+      "odds_ratio": 0.65
+     }
+    ]
+   },
+   "M4 all": {
+    "n": 43121,
+    "clusters": 1361,
+    "mcfadden_r2": 0.2073,
+    "auc": 0.8104,
+    "ame": [
+     {
+      "var": "Income",
+      "level": "10,001-15,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 2.65,
+      "lo": 1.15,
+      "hi": 4.16,
+      "odds_ratio": 1.39
+     },
+     {
+      "var": "Income",
+      "level": "15,001-20,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 4.1,
+      "lo": 2.04,
+      "hi": 6.16,
+      "odds_ratio": 1.63
+     },
+     {
+      "var": "Income",
+      "level": "20,001-30,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 5.49,
+      "lo": 3.37,
+      "hi": 7.62,
+      "odds_ratio": 1.87
+     },
+     {
+      "var": "Income",
+      "level": "30,001-50,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 6.02,
+      "lo": 3.85,
+      "hi": 8.19,
+      "odds_ratio": 1.96
+     },
+     {
+      "var": "Income",
+      "level": "50,001-1,00,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 8.6,
+      "lo": 6.14,
+      "hi": 11.07,
+      "odds_ratio": 2.47
+     },
+     {
+      "var": "Income",
+      "level": "Above 1,00,000",
+      "ref": "Up to 10,000",
+      "ame_pp": 15.48,
+      "lo": 10.81,
+      "hi": 20.15,
+      "odds_ratio": 4.13
+     },
+     {
+      "var": "Income",
+      "level": "Not disclosed",
+      "ref": "Up to 10,000",
+      "ame_pp": 6.89,
+      "lo": 4.27,
+      "hi": 9.5,
+      "odds_ratio": 2.13
+     },
+     {
+      "var": "NCCS",
+      "level": "B",
+      "ref": "C/D/E",
+      "ame_pp": 2.58,
+      "lo": 1.71,
+      "hi": 3.45,
+      "odds_ratio": 1.48
+     },
+     {
+      "var": "NCCS",
+      "level": "A",
+      "ref": "C/D/E",
+      "ame_pp": 14.58,
+      "lo": 13.15,
+      "hi": 16.01,
+      "odds_ratio": 4.43
+     },
+     {
+      "var": "Education",
+      "level": "12th / some college",
+      "ref": "Up to 10th",
+      "ame_pp": 1.2,
+      "lo": 0.13,
+      "hi": 2.27,
+      "odds_ratio": 1.14
+     },
+     {
+      "var": "Education",
+      "level": "Graduate",
+      "ref": "Up to 10th",
+      "ame_pp": 3.57,
+      "lo": 2.32,
+      "hi": 4.82,
+      "odds_ratio": 1.44
+     },
+     {
+      "var": "Education",
+      "level": "Postgraduate",
+      "ref": "Up to 10th",
+      "ame_pp": 2.45,
+      "lo": 0.79,
+      "hi": 4.11,
+      "odds_ratio": 1.29
+     },
+     {
+      "var": "Area",
+      "level": "Urban",
+      "ref": "Rural",
+      "ame_pp": 5.48,
+      "lo": 3.8,
+      "hi": 7.17,
+      "odds_ratio": 1.74
+     },
+     {
+      "var": "Gender",
+      "level": "Female",
+      "ref": "Male",
+      "ame_pp": -6.87,
+      "lo": -8.08,
+      "hi": -5.67,
+      "odds_ratio": 0.47
+     },
+     {
+      "var": "Generation",
+      "level": "Millennials",
+      "ref": "Gen Z",
+      "ame_pp": 1.08,
+      "lo": 0.34,
+      "hi": 1.82,
+      "odds_ratio": 1.11
+     },
+     {
+      "var": "Generation",
+      "level": "Gen X",
+      "ref": "Gen Z",
+      "ame_pp": -0.93,
+      "lo": -1.96,
+      "hi": 0.1,
+      "odds_ratio": 0.91
+     },
+     {
+      "var": "Generation",
+      "level": "Silver Gen",
+      "ref": "Gen Z",
+      "ame_pp": -5.52,
+      "lo": -7.38,
+      "hi": -3.65,
+      "odds_ratio": 0.51
+     },
+     {
+      "var": "Risk",
+      "level": "Stable returns, minimal loss",
+      "ref": "Capital preservation",
+      "ame_pp": 1.8,
+      "lo": 0.7,
+      "hi": 2.89,
+      "odds_ratio": 1.21
+     },
+     {
+      "var": "Risk",
+      "level": "Better returns, some ups and downs",
+      "ref": "Capital preservation",
+      "ame_pp": 3.92,
+      "lo": 2.32,
+      "hi": 5.52,
+      "odds_ratio": 1.48
+     },
+     {
+      "var": "Risk",
+      "level": "High returns, high risk",
+      "ref": "Capital preservation",
+      "ame_pp": 5.88,
+      "lo": 3.88,
+      "hi": 7.88,
+      "odds_ratio": 1.75
+     },
+     {
+      "var": "Knowledge",
+      "level": "Medium",
+      "ref": "Low",
+      "ame_pp": -1.89,
+      "lo": -3.12,
+      "hi": -0.67,
+      "odds_ratio": 0.82
+     },
+     {
+      "var": "Knowledge",
+      "level": "High",
+      "ref": "Low",
+      "ame_pp": 13.21,
+      "lo": 10.72,
+      "hi": 15.7,
+      "odds_ratio": 2.86
+     },
+     {
+      "var": "SEBI named",
+      "level": "Yes",
+      "ref": "No",
+      "ame_pp": 5.72,
+      "lo": 4.5,
+      "hi": 6.95,
+      "odds_ratio": 1.73
+     },
+     {
+      "var": "Well regulated",
+      "level": "Agree",
+      "ref": "Neutral / disagree",
+      "ame_pp": 3.3,
+      "lo": 2.37,
+      "hi": 4.22,
+      "odds_ratio": 1.41
+     },
+     {
+      "var": "Well regulated",
+      "level": "Don't know",
+      "ref": "Neutral / disagree",
+      "ame_pp": -3.41,
+      "lo": -5.07,
+      "hi": -1.76,
+      "odds_ratio": 0.64
+     },
+     {
+      "var": "Accessible",
+      "level": "Agree",
+      "ref": "Neutral / disagree",
+      "ame_pp": 3.76,
+      "lo": 2.86,
+      "hi": 4.66,
+      "odds_ratio": 1.49
+     },
+     {
+      "var": "Accessible",
+      "level": "Don't know",
+      "ref": "Neutral / disagree",
+      "ame_pp": -3.02,
+      "lo": -4.48,
+      "hi": -1.56,
+      "odds_ratio": 0.67
+     }
+    ]
+   }
+  },
+  "sens_inflation_item_only": {
+   "n": 43121,
+   "clusters": 1361,
+   "mcfadden_r2": 0.1963,
+   "auc": 0.8055,
+   "ame": [
+    {
+     "var": "Income",
+     "level": "10,001-15,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 2.48,
+     "lo": 0.98,
+     "hi": 3.99,
+     "odds_ratio": 1.35
+    },
+    {
+     "var": "Income",
+     "level": "15,001-20,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 3.88,
+     "lo": 1.84,
+     "hi": 5.92,
+     "odds_ratio": 1.57
+    },
+    {
+     "var": "Income",
+     "level": "20,001-30,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 5.38,
+     "lo": 3.27,
+     "hi": 7.49,
+     "odds_ratio": 1.82
+    },
+    {
+     "var": "Income",
+     "level": "30,001-50,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 5.97,
+     "lo": 3.82,
+     "hi": 8.11,
+     "odds_ratio": 1.92
+    },
+    {
+     "var": "Income",
+     "level": "50,001-1,00,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 8.75,
+     "lo": 6.24,
+     "hi": 11.26,
+     "odds_ratio": 2.45
+    },
+    {
+     "var": "Income",
+     "level": "Above 1,00,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 15.88,
+     "lo": 11.19,
+     "hi": 20.56,
+     "odds_ratio": 4.12
+    },
+    {
+     "var": "Income",
+     "level": "Not disclosed",
+     "ref": "Up to 10,000",
+     "ame_pp": 7.14,
+     "lo": 4.43,
+     "hi": 9.86,
+     "odds_ratio": 2.14
+    },
+    {
+     "var": "NCCS",
+     "level": "B",
+     "ref": "C/D/E",
+     "ame_pp": 2.44,
+     "lo": 1.58,
+     "hi": 3.3,
+     "odds_ratio": 1.44
+    },
+    {
+     "var": "NCCS",
+     "level": "A",
+     "ref": "C/D/E",
+     "ame_pp": 14.74,
+     "lo": 13.3,
+     "hi": 16.18,
+     "odds_ratio": 4.37
+    },
+    {
+     "var": "Education",
+     "level": "12th / some college",
+     "ref": "Up to 10th",
+     "ame_pp": 1.19,
+     "lo": 0.11,
+     "hi": 2.26,
+     "odds_ratio": 1.14
+    },
+    {
+     "var": "Education",
+     "level": "Graduate",
+     "ref": "Up to 10th",
+     "ame_pp": 3.71,
+     "lo": 2.46,
+     "hi": 4.96,
+     "odds_ratio": 1.45
+    },
+    {
+     "var": "Education",
+     "level": "Postgraduate",
+     "ref": "Up to 10th",
+     "ame_pp": 3.38,
+     "lo": 1.64,
+     "hi": 5.12,
+     "odds_ratio": 1.41
+    },
+    {
+     "var": "Area",
+     "level": "Urban",
+     "ref": "Rural",
+     "ame_pp": 5.82,
+     "lo": 4.11,
+     "hi": 7.53,
+     "odds_ratio": 1.78
+    },
+    {
+     "var": "Gender",
+     "level": "Female",
+     "ref": "Male",
+     "ame_pp": -7.2,
+     "lo": -8.42,
+     "hi": -5.98,
+     "odds_ratio": 0.46
+    },
+    {
+     "var": "Generation",
+     "level": "Millennials",
+     "ref": "Gen Z",
+     "ame_pp": 1.04,
+     "lo": 0.3,
+     "hi": 1.79,
+     "odds_ratio": 1.11
+    },
+    {
+     "var": "Generation",
+     "level": "Gen X",
+     "ref": "Gen Z",
+     "ame_pp": -1.13,
+     "lo": -2.16,
+     "hi": -0.09,
+     "odds_ratio": 0.89
+    },
+    {
+     "var": "Generation",
+     "level": "Silver Gen",
+     "ref": "Gen Z",
+     "ame_pp": -5.67,
+     "lo": -7.51,
+     "hi": -3.83,
+     "odds_ratio": 0.5
+    },
+    {
+     "var": "Risk",
+     "level": "Stable returns, minimal loss",
+     "ref": "Capital preservation",
+     "ame_pp": 1.33,
+     "lo": 0.25,
+     "hi": 2.41,
+     "odds_ratio": 1.15
+    },
+    {
+     "var": "Risk",
+     "level": "Better returns, some ups and downs",
+     "ref": "Capital preservation",
+     "ame_pp": 3.41,
+     "lo": 1.81,
+     "hi": 5.01,
+     "odds_ratio": 1.4
+    },
+    {
+     "var": "Risk",
+     "level": "High returns, high risk",
+     "ref": "Capital preservation",
+     "ame_pp": 5.45,
+     "lo": 3.49,
+     "hi": 7.4,
+     "odds_ratio": 1.67
+    },
+    {
+     "var": "Inflation item",
+     "level": "Correct",
+     "ref": "Not correct",
+     "ame_pp": 0.2,
+     "lo": -0.93,
+     "hi": 1.32,
+     "odds_ratio": 1.02
+    },
+    {
+     "var": "SEBI named",
+     "level": "Yes",
+     "ref": "No",
+     "ame_pp": 6.12,
+     "lo": 4.89,
+     "hi": 7.35,
+     "odds_ratio": 1.77
+    },
+    {
+     "var": "Well regulated",
+     "level": "Agree",
+     "ref": "Neutral / disagree",
+     "ame_pp": 3.49,
+     "lo": 2.54,
+     "hi": 4.44,
+     "odds_ratio": 1.43
+    },
+    {
+     "var": "Well regulated",
+     "level": "Don't know",
+     "ref": "Neutral / disagree",
+     "ame_pp": -3.55,
+     "lo": -5.2,
+     "hi": -1.9,
+     "odds_ratio": 0.63
+    },
+    {
+     "var": "Accessible",
+     "level": "Agree",
+     "ref": "Neutral / disagree",
+     "ame_pp": 3.98,
+     "lo": 3.06,
+     "hi": 4.9,
+     "odds_ratio": 1.51
+    },
+    {
+     "var": "Accessible",
+     "level": "Don't know",
+     "ref": "Neutral / disagree",
+     "ame_pp": -3.1,
+     "lo": -4.56,
+     "hi": -1.63,
+     "odds_ratio": 0.66
+    }
+   ]
+  },
+  "sens_familiarity_and_inflation": {
+   "n": 43121,
+   "clusters": 1361,
+   "mcfadden_r2": 0.2222,
+   "auc": 0.8213,
+   "ame": [
+    {
+     "var": "Income",
+     "level": "10,001-15,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 2.62,
+     "lo": 1.03,
+     "hi": 4.21,
+     "odds_ratio": 1.37
+    },
+    {
+     "var": "Income",
+     "level": "15,001-20,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 3.95,
+     "lo": 1.81,
+     "hi": 6.08,
+     "odds_ratio": 1.58
+    },
+    {
+     "var": "Income",
+     "level": "20,001-30,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 4.95,
+     "lo": 2.74,
+     "hi": 7.16,
+     "odds_ratio": 1.75
+    },
+    {
+     "var": "Income",
+     "level": "30,001-50,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 4.74,
+     "lo": 2.51,
+     "hi": 6.98,
+     "odds_ratio": 1.71
+    },
+    {
+     "var": "Income",
+     "level": "50,001-1,00,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 7.06,
+     "lo": 4.55,
+     "hi": 9.57,
+     "odds_ratio": 2.13
+    },
+    {
+     "var": "Income",
+     "level": "Above 1,00,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 13.61,
+     "lo": 8.85,
+     "hi": 18.37,
+     "odds_ratio": 3.59
+    },
+    {
+     "var": "Income",
+     "level": "Not disclosed",
+     "ref": "Up to 10,000",
+     "ame_pp": 5.98,
+     "lo": 3.34,
+     "hi": 8.62,
+     "odds_ratio": 1.93
+    },
+    {
+     "var": "NCCS",
+     "level": "B",
+     "ref": "C/D/E",
+     "ame_pp": 2.42,
+     "lo": 1.49,
+     "hi": 3.35,
+     "odds_ratio": 1.42
+    },
+    {
+     "var": "NCCS",
+     "level": "A",
+     "ref": "C/D/E",
+     "ame_pp": 13.29,
+     "lo": 11.84,
+     "hi": 14.73,
+     "odds_ratio": 3.95
+    },
+    {
+     "var": "Education",
+     "level": "12th / some college",
+     "ref": "Up to 10th",
+     "ame_pp": 1.24,
+     "lo": 0.11,
+     "hi": 2.37,
+     "odds_ratio": 1.14
+    },
+    {
+     "var": "Education",
+     "level": "Graduate",
+     "ref": "Up to 10th",
+     "ame_pp": 3.34,
+     "lo": 2.04,
+     "hi": 4.64,
+     "odds_ratio": 1.41
+    },
+    {
+     "var": "Education",
+     "level": "Postgraduate",
+     "ref": "Up to 10th",
+     "ame_pp": 1.73,
+     "lo": -0.01,
+     "hi": 3.47,
+     "odds_ratio": 1.2
+    },
+    {
+     "var": "Area",
+     "level": "Urban",
+     "ref": "Rural",
+     "ame_pp": 4.66,
+     "lo": 2.93,
+     "hi": 6.39,
+     "odds_ratio": 1.61
+    },
+    {
+     "var": "Gender",
+     "level": "Female",
+     "ref": "Male",
+     "ame_pp": -6.43,
+     "lo": -7.71,
+     "hi": -5.15,
+     "odds_ratio": 0.49
+    },
+    {
+     "var": "Generation",
+     "level": "Millennials",
+     "ref": "Gen Z",
+     "ame_pp": 1.2,
+     "lo": 0.45,
+     "hi": 1.94,
+     "odds_ratio": 1.13
+    },
+    {
+     "var": "Generation",
+     "level": "Gen X",
+     "ref": "Gen Z",
+     "ame_pp": -0.64,
+     "lo": -1.71,
+     "hi": 0.42,
+     "odds_ratio": 0.93
+    },
+    {
+     "var": "Generation",
+     "level": "Silver Gen",
+     "ref": "Gen Z",
+     "ame_pp": -5.27,
+     "lo": -7.16,
+     "hi": -3.38,
+     "odds_ratio": 0.52
+    },
+    {
+     "var": "Risk",
+     "level": "Stable returns, minimal loss",
+     "ref": "Capital preservation",
+     "ame_pp": 1.53,
+     "lo": 0.43,
+     "hi": 2.63,
+     "odds_ratio": 1.18
+    },
+    {
+     "var": "Risk",
+     "level": "Better returns, some ups and downs",
+     "ref": "Capital preservation",
+     "ame_pp": 3.37,
+     "lo": 1.72,
+     "hi": 5.02,
+     "odds_ratio": 1.41
+    },
+    {
+     "var": "Risk",
+     "level": "High returns, high risk",
+     "ref": "Capital preservation",
+     "ame_pp": 5.27,
+     "lo": 3.28,
+     "hi": 7.25,
+     "odds_ratio": 1.67
+    },
+    {
+     "var": "Familiarity",
+     "level": "Familiar",
+     "ref": "Little / don't know",
+     "ame_pp": 10.07,
+     "lo": 8.87,
+     "hi": 11.27,
+     "odds_ratio": 2.66
+    },
+    {
+     "var": "Inflation item",
+     "level": "Correct",
+     "ref": "Not correct",
+     "ame_pp": 0.18,
+     "lo": -0.93,
+     "hi": 1.29,
+     "odds_ratio": 1.02
+    },
+    {
+     "var": "SEBI named",
+     "level": "Yes",
+     "ref": "No",
+     "ame_pp": 4.75,
+     "lo": 3.54,
+     "hi": 5.95,
+     "odds_ratio": 1.59
+    },
+    {
+     "var": "Well regulated",
+     "level": "Agree",
+     "ref": "Neutral / disagree",
+     "ame_pp": 3.17,
+     "lo": 2.21,
+     "hi": 4.13,
+     "odds_ratio": 1.4
+    },
+    {
+     "var": "Well regulated",
+     "level": "Don't know",
+     "ref": "Neutral / disagree",
+     "ame_pp": -2.74,
+     "lo": -4.56,
+     "hi": -0.93,
+     "odds_ratio": 0.7
+    },
+    {
+     "var": "Accessible",
+     "level": "Agree",
+     "ref": "Neutral / disagree",
+     "ame_pp": 3.49,
+     "lo": 2.54,
+     "hi": 4.45,
+     "odds_ratio": 1.45
+    },
+    {
+     "var": "Accessible",
+     "level": "Don't know",
+     "ref": "Neutral / disagree",
+     "ame_pp": -2.97,
+     "lo": -4.55,
+     "hi": -1.38,
+     "odds_ratio": 0.68
+    }
+   ]
+  },
+  "sens_random_recruits_only": {
+   "n": 26278,
+   "clusters": 1310,
+   "mcfadden_r2": 0.2111,
+   "auc": 0.811,
+   "ame": [
+    {
+     "var": "Income",
+     "level": "10,001-15,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 3.93,
+     "lo": 2.29,
+     "hi": 5.58,
+     "odds_ratio": 1.66
+    },
+    {
+     "var": "Income",
+     "level": "15,001-20,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 5.39,
+     "lo": 3.31,
+     "hi": 7.46,
+     "odds_ratio": 1.93
+    },
+    {
+     "var": "Income",
+     "level": "20,001-30,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 6.05,
+     "lo": 4.09,
+     "hi": 8.01,
+     "odds_ratio": 2.06
+    },
+    {
+     "var": "Income",
+     "level": "30,001-50,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 7.63,
+     "lo": 5.39,
+     "hi": 9.87,
+     "odds_ratio": 2.39
+    },
+    {
+     "var": "Income",
+     "level": "50,001-1,00,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 11.18,
+     "lo": 8.43,
+     "hi": 13.93,
+     "odds_ratio": 3.23
+    },
+    {
+     "var": "Income",
+     "level": "Above 1,00,000",
+     "ref": "Up to 10,000",
+     "ame_pp": 20.47,
+     "lo": 14.98,
+     "hi": 25.96,
+     "odds_ratio": 6.12
+    },
+    {
+     "var": "Income",
+     "level": "Not disclosed",
+     "ref": "Up to 10,000",
+     "ame_pp": 4.81,
+     "lo": 2.39,
+     "hi": 7.23,
+     "odds_ratio": 1.82
+    },
+    {
+     "var": "NCCS",
+     "level": "B",
+     "ref": "C/D/E",
+     "ame_pp": 0.84,
+     "lo": -0.38,
+     "hi": 2.05,
+     "odds_ratio": 1.13
+    },
+    {
+     "var": "NCCS",
+     "level": "A",
+     "ref": "C/D/E",
+     "ame_pp": 13.77,
+     "lo": 11.97,
+     "hi": 15.57,
+     "odds_ratio": 3.77
+    },
+    {
+     "var": "Education",
+     "level": "12th / some college",
+     "ref": "Up to 10th",
+     "ame_pp": 1.02,
+     "lo": -0.35,
+     "hi": 2.39,
+     "odds_ratio": 1.12
+    },
+    {
+     "var": "Education",
+     "level": "Graduate",
+     "ref": "Up to 10th",
+     "ame_pp": 3.2,
+     "lo": 1.81,
+     "hi": 4.59,
+     "odds_ratio": 1.39
+    },
+    {
+     "var": "Education",
+     "level": "Postgraduate",
+     "ref": "Up to 10th",
+     "ame_pp": 3.58,
+     "lo": 1.7,
+     "hi": 5.46,
+     "odds_ratio": 1.44
+    },
+    {
+     "var": "Area",
+     "level": "Urban",
+     "ref": "Rural",
+     "ame_pp": 7.33,
+     "lo": 5.1,
+     "hi": 9.56,
+     "odds_ratio": 2.11
+    },
+    {
+     "var": "Gender",
+     "level": "Female",
+     "ref": "Male",
+     "ame_pp": -5.25,
+     "lo": -6.58,
+     "hi": -3.93,
+     "odds_ratio": 0.57
+    },
+    {
+     "var": "Generation",
+     "level": "Millennials",
+     "ref": "Gen Z",
+     "ame_pp": 0.11,
+     "lo": -0.85,
+     "hi": 1.07,
+     "odds_ratio": 1.01
+    },
+    {
+     "var": "Generation",
+     "level": "Gen X",
+     "ref": "Gen Z",
+     "ame_pp": -1.1,
+     "lo": -2.54,
+     "hi": 0.34,
+     "odds_ratio": 0.89
+    },
+    {
+     "var": "Generation",
+     "level": "Silver Gen",
+     "ref": "Gen Z",
+     "ame_pp": -4.64,
+     "lo": -7.18,
+     "hi": -2.11,
+     "odds_ratio": 0.58
+    },
+    {
+     "var": "Risk",
+     "level": "Stable returns, minimal loss",
+     "ref": "Capital preservation",
+     "ame_pp": 1.72,
+     "lo": 0.56,
+     "hi": 2.88,
+     "odds_ratio": 1.2
+    },
+    {
+     "var": "Risk",
+     "level": "Better returns, some ups and downs",
+     "ref": "Capital preservation",
+     "ame_pp": 3.37,
+     "lo": 1.56,
+     "hi": 5.18,
+     "odds_ratio": 1.41
+    },
+    {
+     "var": "Risk",
+     "level": "High returns, high risk",
+     "ref": "Capital preservation",
+     "ame_pp": 5.9,
+     "lo": 3.73,
+     "hi": 8.07,
+     "odds_ratio": 1.76
+    },
+    {
+     "var": "Knowledge",
+     "level": "Medium",
+     "ref": "Low",
+     "ame_pp": -2.91,
+     "lo": -4.37,
+     "hi": -1.45,
+     "odds_ratio": 0.73
+    },
+    {
+     "var": "Knowledge",
+     "level": "High",
+     "ref": "Low",
+     "ame_pp": 13.96,
+     "lo": 10.98,
+     "hi": 16.94,
+     "odds_ratio": 2.99
+    },
+    {
+     "var": "SEBI named",
+     "level": "Yes",
+     "ref": "No",
+     "ame_pp": 4.14,
+     "lo": 2.79,
+     "hi": 5.49,
+     "odds_ratio": 1.5
+    },
+    {
+     "var": "Well regulated",
+     "level": "Agree",
+     "ref": "Neutral / disagree",
+     "ame_pp": 4.13,
+     "lo": 2.99,
+     "hi": 5.28,
+     "odds_ratio": 1.56
+    },
+    {
+     "var": "Well regulated",
+     "level": "Don't know",
+     "ref": "Neutral / disagree",
+     "ame_pp": -2.16,
+     "lo": -4.7,
+     "hi": 0.38,
+     "odds_ratio": 0.75
+    },
+    {
+     "var": "Accessible",
+     "level": "Agree",
+     "ref": "Neutral / disagree",
+     "ame_pp": 3.21,
+     "lo": 2.04,
+     "hi": 4.38,
+     "odds_ratio": 1.41
+    },
+    {
+     "var": "Accessible",
+     "level": "Don't know",
+     "ref": "Neutral / disagree",
+     "ame_pp": -1.24,
+     "lo": -3.38,
+     "hi": 0.9,
+     "odds_ratio": 0.86
+    }
+   ]
+  }
+ },
+ "task4_sources": {
+  "picks_per_response": {
+   "3": 25146,
+   "2": 1
+  },
+  "responses": 25147,
+  "respondents": 21184,
+  "answered_two_products": 3963,
+  "fig9_1": [
+   {
+    "source": "Friends, family, colleagues",
+    "pooled": {
+     "pct": 58.91,
+     "lo": 56.5,
+     "hi": 61.31,
+     "n": 25147
+    },
+    "base_weighted_avg": 58.88,
+    "published": 59,
+    "by_product": {
+     "MF/ETF": {
+      "pct": 59.79,
+      "lo": 57.29,
+      "hi": 62.3,
+      "n": 13862
+     },
+     "Stocks": {
+      "pct": 58.18,
+      "lo": 55.31,
+      "hi": 61.06,
+      "n": 9797
+     },
+     "F&O": {
+      "pct": 51.83,
+      "lo": 46.59,
+      "hi": 57.08,
+      "n": 581
+     },
+     "REITs/InvITs": {
+      "pct": 59.75,
+      "lo": 53.3,
+      "hi": 66.2,
+      "n": 511
+     },
+     "Corporate bonds": {
+      "pct": 52.19,
+      "lo": 45.8,
+      "hi": 58.59,
+      "n": 313
+     },
+     "AIF": {
+      "suppressed": "n < 100",
+      "n": 83
+     }
+    }
+   },
+   {
+    "source": "Finfluencers",
+    "pooled": {
+     "pct": 55.8,
+     "lo": 53.91,
+     "hi": 57.69,
+     "n": 25147
+    },
+    "base_weighted_avg": 55.79,
+    "published": 56,
+    "by_product": {
+     "MF/ETF": {
+      "pct": 55.08,
+      "lo": 52.98,
+      "hi": 57.18,
+      "n": 13862
+     },
+     "Stocks": {
+      "pct": 56.91,
+      "lo": 54.57,
+      "hi": 59.25,
+      "n": 9797
+     },
+     "F&O": {
+      "pct": 54.7,
+      "lo": 49.19,
+      "hi": 60.22,
+      "n": 581
+     },
+     "REITs/InvITs": {
+      "pct": 58.21,
+      "lo": 52.52,
+      "hi": 63.9,
+      "n": 511
+     },
+     "Corporate bonds": {
+      "pct": 54.91,
+      "lo": 48.31,
+      "hi": 61.5,
+      "n": 313
+     },
+     "AIF": {
+      "suppressed": "n < 100",
+      "n": 83
+     }
+    }
+   },
+   {
+    "source": "Online communities",
+    "pooled": {
+     "pct": 34.44,
+     "lo": 33.05,
+     "hi": 35.83,
+     "n": 25147
+    },
+    "base_weighted_avg": 34.45,
+    "published": 34,
+    "by_product": {
+     "MF/ETF": {
+      "pct": 32.12,
+      "lo": 30.54,
+      "hi": 33.7,
+      "n": 13862
+     },
+     "Stocks": {
+      "pct": 37.31,
+      "lo": 35.48,
+      "hi": 39.13,
+      "n": 9797
+     },
+     "F&O": {
+      "pct": 39.6,
+      "lo": 34.68,
+      "hi": 44.52,
+      "n": 581
+     },
+     "REITs/InvITs": {
+      "pct": 37.3,
+      "lo": 32.48,
+      "hi": 42.12,
+      "n": 511
+     },
+     "Corporate bonds": {
+      "pct": 31.17,
+      "lo": 24.83,
+      "hi": 37.51,
+      "n": 313
+     },
+     "AIF": {
+      "suppressed": "n < 100",
+      "n": 83
+     }
+    }
+   },
+   {
+    "source": "Financial news & blogs",
+    "pooled": {
+     "pct": 27.53,
+     "lo": 25.88,
+     "hi": 29.18,
+     "n": 25147
+    },
+    "base_weighted_avg": 27.52,
+    "published": 28,
+    "by_product": {
+     "MF/ETF": {
+      "pct": 27.45,
+      "lo": 25.64,
+      "hi": 29.26,
+      "n": 13862
+     },
+     "Stocks": {
+      "pct": 28.19,
+      "lo": 26.17,
+      "hi": 30.21,
+      "n": 9797
+     },
+     "F&O": {
+      "pct": 25.77,
+      "lo": 18.96,
+      "hi": 32.57,
+      "n": 581
+     },
+     "REITs/InvITs": {
+      "pct": 21.19,
+      "lo": 16.55,
+      "hi": 25.83,
+      "n": 511
+     },
+     "Corporate bonds": {
+      "pct": 26.3,
+      "lo": 21.04,
+      "hi": 31.55,
+      "n": 313
+     },
+     "AIF": {
+      "suppressed": "n < 100",
+      "n": 83
+     }
+    }
+   },
+   {
+    "source": "Financial professionals",
+    "pooled": {
+     "pct": 25.01,
+     "lo": 23.89,
+     "hi": 26.13,
+     "n": 25147
+    },
+    "base_weighted_avg": 25.03,
+    "published": 25,
+    "by_product": {
+     "MF/ETF": {
+      "pct": 25.66,
+      "lo": 24.28,
+      "hi": 27.04,
+      "n": 13862
+     },
+     "Stocks": {
+      "pct": 23.5,
+      "lo": 22.24,
+      "hi": 24.76,
+      "n": 9797
+     },
+     "F&O": {
+      "pct": 26.48,
+      "lo": 21.28,
+      "hi": 31.68,
+      "n": 581
+     },
+     "REITs/InvITs": {
+      "pct": 29.98,
+      "lo": 24.59,
+      "hi": 35.36,
+      "n": 511
+     },
+     "Corporate bonds": {
+      "pct": 30.88,
+      "lo": 24.62,
+      "hi": 37.14,
+      "n": 313
+     },
+     "AIF": {
+      "suppressed": "n < 100",
+      "n": 83
+     }
+    }
+   },
+   {
+    "source": "Analysis reports",
+    "pooled": {
+     "pct": 24.46,
+     "lo": 23.27,
+     "hi": 25.66,
+     "n": 25147
+    },
+    "base_weighted_avg": 24.48,
+    "published": 25,
+    "by_product": {
+     "MF/ETF": {
+      "pct": 24.37,
+      "lo": 23.07,
+      "hi": 25.68,
+      "n": 13862
+     },
+     "Stocks": {
+      "pct": 23.91,
+      "lo": 22.3,
+      "hi": 25.52,
+      "n": 9797
+     },
+     "F&O": {
+      "pct": 30.65,
+      "lo": 25.71,
+      "hi": 35.6,
+      "n": 581
+     },
+     "REITs/InvITs": {
+      "pct": 27.05,
+      "lo": 22.73,
+      "hi": 31.37,
+      "n": 511
+     },
+     "Corporate bonds": {
+      "pct": 32.77,
+      "lo": 27.33,
+      "hi": 38.22,
+      "n": 313
+     },
+     "AIF": {
+      "suppressed": "n < 100",
+      "n": 83
+     }
+    }
+   },
+   {
+    "source": "Educational resources",
+    "pooled": {
+     "pct": 21.18,
+     "lo": 20.1,
+     "hi": 22.26,
+     "n": 25147
+    },
+    "base_weighted_avg": 21.19,
+    "published": 21,
+    "by_product": {
+     "MF/ETF": {
+      "pct": 20.45,
+      "lo": 19.14,
+      "hi": 21.75,
+      "n": 13862
+     },
+     "Stocks": {
+      "pct": 21.96,
+      "lo": 20.57,
+      "hi": 23.35,
+      "n": 9797
+     },
+     "F&O": {
+      "pct": 20.22,
+      "lo": 16.67,
+      "hi": 23.77,
+      "n": 581
+     },
+     "REITs/InvITs": {
+      "pct": 23.41,
+      "lo": 18.68,
+      "hi": 28.15,
+      "n": 511
+     },
+     "Corporate bonds": {
+      "pct": 25.72,
+      "lo": 20.55,
+      "hi": 30.88,
+      "n": 313
+     },
+     "AIF": {
+      "suppressed": "n < 100",
+      "n": 83
+     }
+    }
+   },
+   {
+    "source": "SEBI/NISM/exchange websites",
+    "pooled": {
+     "pct": 20.89,
+     "lo": 19.48,
+     "hi": 22.31,
+     "n": 25147
+    },
+    "base_weighted_avg": 20.91,
+    "published": 21,
+    "by_product": {
+     "MF/ETF": {
+      "pct": 20.26,
+      "lo": 18.88,
+      "hi": 21.65,
+      "n": 13862
+     },
+     "Stocks": {
+      "pct": 21.01,
+      "lo": 19.07,
+      "hi": 22.95,
+      "n": 9797
+     },
+     "F&O": {
+      "pct": 24.65,
+      "lo": 20.67,
+      "hi": 28.64,
+      "n": 581
+     },
+     "REITs/InvITs": {
+      "pct": 25.66,
+      "lo": 21.87,
+      "hi": 29.44,
+      "n": 511
+     },
+     "Corporate bonds": {
+      "pct": 30.44,
+      "lo": 24.32,
+      "hi": 36.56,
+      "n": 313
+     },
+     "AIF": {
+      "suppressed": "n < 100",
+      "n": 83
+     }
+    }
+   },
+   {
+    "source": "Company-run education",
+    "pooled": {
+     "pct": 16.11,
+     "lo": 15.31,
+     "hi": 16.91,
+     "n": 25147
+    },
+    "base_weighted_avg": 16.1,
+    "published": 16,
+    "by_product": {
+     "MF/ETF": {
+      "pct": 17.08,
+      "lo": 16.1,
+      "hi": 18.07,
+      "n": 13862
+     },
+     "Stocks": {
+      "pct": 15.28,
+      "lo": 14.27,
+      "hi": 16.28,
+      "n": 9797
+     },
+     "F&O": {
+      "pct": 16.28,
+      "lo": 12.56,
+      "hi": 20.0,
+      "n": 581
+     },
+     "REITs/InvITs": {
+      "pct": 9.8,
+      "lo": 6.83,
+      "hi": 12.76,
+      "n": 511
+     },
+     "Corporate bonds": {
+      "pct": 8.84,
+      "lo": 5.49,
+      "hi": 12.19,
+      "n": 313
+     },
+     "AIF": {
+      "suppressed": "n < 100",
+      "n": 83
+     }
+    }
+   },
+   {
+    "source": "Institution-run education",
+    "pooled": {
+     "pct": 15.52,
+     "lo": 14.35,
+     "hi": 16.69,
+     "n": 25147
+    },
+    "base_weighted_avg": 15.49,
+    "published": 15,
+    "by_product": {
+     "MF/ETF": {
+      "pct": 17.54,
+      "lo": 16.0,
+      "hi": 19.09,
+      "n": 13862
+     },
+     "Stocks": {
+      "pct": 13.69,
+      "lo": 12.39,
+      "hi": 14.99,
+      "n": 9797
+     },
+     "F&O": {
+      "pct": 9.69,
+      "lo": 6.85,
+      "hi": 12.53,
+      "n": 581
+     },
+     "REITs/InvITs": {
+      "pct": 7.65,
+      "lo": 5.51,
+      "hi": 9.8,
+      "n": 511
+     },
+     "Corporate bonds": {
+      "pct": 6.2,
+      "lo": 2.77,
+      "hi": 9.63,
+      "n": 313
+     },
+     "AIF": {
+      "suppressed": "n < 100",
+      "n": 83
+     }
+    }
+   }
+  ],
+  "informal_only_response_level": {
+   "pct": 11.06,
+   "lo": 9.65,
+   "hi": 12.46,
+   "n": 25147
+  },
+  "informal_only_by_product": {
+   "MF/ETF": {
+    "pct": 10.35,
+    "lo": 8.97,
+    "hi": 11.73,
+    "n": 13862
+   },
+   "Stocks": {
+    "pct": 12.13,
+    "lo": 10.2,
+    "hi": 14.06,
+    "n": 9797
+   },
+   "F&O": {
+    "pct": 10.81,
+    "lo": 7.29,
+    "hi": 14.33,
+    "n": 581
+   },
+   "REITs/InvITs": {
+    "pct": 12.59,
+    "lo": 8.01,
+    "hi": 17.17,
+    "n": 511
+   },
+   "Corporate bonds": {
+    "pct": 7.22,
+    "lo": 3.28,
+    "hi": 11.16,
+    "n": 313
+   }
+  },
+  "informal_only_person_level": {
+   "pct": 10.46,
+   "lo": 9.09,
+   "hi": 11.84,
+   "n": 21184
+  },
+  "informal_only_one_product_people": {
+   "pct": 11.77,
+   "lo": 10.28,
+   "hi": 13.27,
+   "n": 17221
+  },
+  "at_least_one_informal_person": {
+   "pct": 90.25,
+   "lo": 89.18,
+   "hi": 91.32,
+   "n": 21184
+  },
+  "two_or_more_informal_person": {
+   "pct": 56.24,
+   "lo": 53.98,
+   "hi": 58.51,
+   "n": 21184
+  },
+  "two_or_more_informal_response": {
+   "pct": 49.76,
+   "lo": 47.4,
+   "hi": 52.11,
+   "n": 25147
+  },
+  "at_least_one_informal_response": {
+   "pct": 88.34,
+   "lo": 87.21,
+   "hi": 89.47,
+   "n": 25147
+  },
+  "no_official_person": {
+   "pct": 63.82,
+   "lo": 61.69,
+   "hi": 65.96,
+   "n": 21184
+  },
+  "no_official_response": {
+   "pct": 66.78,
+   "lo": 64.76,
+   "hi": 68.8,
+   "n": 25147
+  },
+  "no_professional_or_official_person": {
+   "pct": 46.01,
+   "lo": 43.97,
+   "hi": 48.06,
+   "n": 21184
+  },
+  "informal_only_expected_if_picks_unrelated": 5.96,
+  "informal_only_by_segment": [
+   {
+    "segment": "Area",
+    "level": "Urban",
+    "pct": 9.34,
+    "lo": 7.69,
+    "hi": 11.0,
+    "n": 16005
+   },
+   {
+    "segment": "Area",
+    "level": "Rural",
+    "pct": 12.53,
+    "lo": 10.35,
+    "hi": 14.71,
+    "n": 5179
+   },
+   {
+    "segment": "NCCS",
+    "level": "A",
+    "pct": 9.44,
+    "lo": 7.96,
+    "hi": 10.92,
+    "n": 16097
+   },
+   {
+    "segment": "NCCS",
+    "level": "B",
+    "pct": 13.28,
+    "lo": 11.28,
+    "hi": 15.28,
+    "n": 4101
+   },
+   {
+    "segment": "NCCS",
+    "level": "C/D/E",
+    "pct": 12.98,
+    "lo": 9.36,
+    "hi": 16.61,
+    "n": 986
+   },
+   {
+    "segment": "Education",
+    "level": "Up to 10th",
+    "pct": 14.77,
+    "lo": 11.88,
+    "hi": 17.67,
+    "n": 2741
+   },
+   {
+    "segment": "Education",
+    "level": "12th / some college",
+    "pct": 11.12,
+    "lo": 9.58,
+    "hi": 12.65,
+    "n": 5555
+   },
+   {
+    "segment": "Education",
+    "level": "Graduate",
+    "pct": 9.57,
+    "lo": 8.04,
+    "hi": 11.1,
+    "n": 10150
+   },
+   {
+    "segment": "Education",
+    "level": "Postgraduate",
+    "pct": 7.46,
+    "lo": 5.96,
+    "hi": 8.96,
+    "n": 2738
+   },
+   {
+    "segment": "Gender",
+    "level": "Male",
+    "pct": 10.59,
+    "lo": 9.09,
+    "hi": 12.08,
+    "n": 17516
+   },
+   {
+    "segment": "Gender",
+    "level": "Female",
+    "pct": 9.88,
+    "lo": 8.07,
+    "hi": 11.69,
+    "n": 3668
+   },
+   {
+    "segment": "Generation",
+    "level": "Gen Z",
+    "pct": 11.89,
+    "lo": 10.05,
+    "hi": 13.73,
+    "n": 9193
+   },
+   {
+    "segment": "Generation",
+    "level": "Millennials",
+    "pct": 9.53,
+    "lo": 8.16,
+    "hi": 10.9,
+    "n": 9671
+   },
+   {
+    "segment": "Generation",
+    "level": "Gen X",
+    "pct": 7.5,
+    "lo": 5.76,
+    "hi": 9.24,
+    "n": 2143
+   },
+   {
+    "segment": "Generation",
+    "level": "Silver Gen",
+    "pct": 18.08,
+    "lo": 10.19,
+    "hi": 25.97,
+    "n": 177
+   }
+  ]
+ },
+ "task5_network": {
+  "MF/ETF": {
+   "n": 13862,
+   "node_pct": {
+    "Friends, family, colleagues": 59.79,
+    "Finfluencers": 55.08,
+    "Online communities": 32.12,
+    "Financial news & blogs": 27.45,
+    "Financial professionals": 25.66,
+    "Analysis reports": 24.37,
+    "Educational resources": 20.45,
+    "SEBI/NISM/exchange websites": 20.26,
+    "Company-run education": 17.08,
+    "Institution-run education": 17.54
+   },
+   "pairs": [
+    {
+     "a": "Friends, family, colleagues",
+     "b": "Finfluencers",
+     "jaccard": 0.471,
+     "both_pct": 36.8,
+     "expected_jaccard": 0.347,
+     "obs_over_expected_both": 1.24,
+     "n_both": 5017
+    },
+    {
+     "a": "Friends, family, colleagues",
+     "b": "Financial news & blogs",
+     "jaccard": 0.255,
+     "both_pct": 17.7,
+     "expected_jaccard": 0.183,
+     "obs_over_expected_both": 1.32,
+     "n_both": 2520
+    },
+    {
+     "a": "Friends, family, colleagues",
+     "b": "Online communities",
+     "jaccard": 0.24,
+     "both_pct": 17.8,
+     "expected_jaccard": 0.211,
+     "obs_over_expected_both": 1.11,
+     "n_both": 2383
+    },
+    {
+     "a": "Finfluencers",
+     "b": "Online communities",
+     "jaccard": 0.227,
+     "both_pct": 16.2,
+     "expected_jaccard": 0.197,
+     "obs_over_expected_both": 1.13,
+     "n_both": 2256
+    },
+    {
+     "a": "Finfluencers",
+     "b": "Financial news & blogs",
+     "jaccard": 0.184,
+     "both_pct": 12.8,
+     "expected_jaccard": 0.171,
+     "obs_over_expected_both": 1.06,
+     "n_both": 1838
+    },
+    {
+     "a": "Friends, family, colleagues",
+     "b": "Financial professionals",
+     "jaccard": 0.152,
+     "both_pct": 11.3,
+     "expected_jaccard": 0.172,
+     "obs_over_expected_both": 0.9,
+     "n_both": 1513
+    },
+    {
+     "a": "Finfluencers",
+     "b": "Financial professionals",
+     "jaccard": 0.139,
+     "both_pct": 9.8,
+     "expected_jaccard": 0.161,
+     "obs_over_expected_both": 0.88,
+     "n_both": 1400
+    },
+    {
+     "a": "Finfluencers",
+     "b": "Analysis reports",
+     "jaccard": 0.128,
+     "both_pct": 9.0,
+     "expected_jaccard": 0.154,
+     "obs_over_expected_both": 0.85,
+     "n_both": 1214
+    },
+    {
+     "a": "Friends, family, colleagues",
+     "b": "Analysis reports",
+     "jaccard": 0.125,
+     "both_pct": 9.4,
+     "expected_jaccard": 0.164,
+     "obs_over_expected_both": 0.79,
+     "n_both": 1263
+    },
+    {
+     "a": "Financial professionals",
+     "b": "Analysis reports",
+     "jaccard": 0.115,
+     "both_pct": 5.2,
+     "expected_jaccard": 0.092,
+     "obs_over_expected_both": 1.22,
+     "n_both": 690
+    },
+    {
+     "a": "Analysis reports",
+     "b": "Institution-run education",
+     "jaccard": 0.112,
+     "both_pct": 4.2,
+     "expected_jaccard": 0.071,
+     "obs_over_expected_both": 1.51,
+     "n_both": 595
+    },
+    {
+     "a": "Analysis reports",
+     "b": "Educational resources",
+     "jaccard": 0.111,
+     "both_pct": 4.5,
+     "expected_jaccard": 0.079,
+     "obs_over_expected_both": 1.36,
+     "n_both": 629
+    },
+    {
+     "a": "Educational resources",
+     "b": "Institution-run education",
+     "jaccard": 0.111,
+     "both_pct": 3.8,
+     "expected_jaccard": 0.065,
+     "obs_over_expected_both": 1.65,
+     "n_both": 539
+    },
+    {
+     "a": "SEBI/NISM/exchange websites",
+     "b": "Institution-run education",
+     "jaccard": 0.111,
+     "both_pct": 3.8,
+     "expected_jaccard": 0.064,
+     "obs_over_expected_both": 1.66,
+     "n_both": 524
+    },
+    {
+     "a": "Friends, family, colleagues",
+     "b": "Educational resources",
+     "jaccard": 0.109,
+     "both_pct": 7.9,
+     "expected_jaccard": 0.14,
+     "obs_over_expected_both": 0.8,
+     "n_both": 1023
+    },
+    {
+     "a": "Financial professionals",
+     "b": "Institution-run education",
+     "jaccard": 0.109,
+     "both_pct": 4.2,
+     "expected_jaccard": 0.073,
+     "obs_over_expected_both": 1.43,
+     "n_both": 621
+    },
+    {
+     "a": "Finfluencers",
+     "b": "SEBI/NISM/exchange websites",
+     "jaccard": 0.107,
+     "both_pct": 7.3,
+     "expected_jaccard": 0.131,
+     "obs_over_expected_both": 0.83,
+     "n_both": 1041
+    },
+    {
+     "a": "Analysis reports",
+     "b": "Company-run education",
+     "jaccard": 0.103,
+     "both_pct": 3.9,
+     "expected_jaccard": 0.07,
+     "obs_over_expected_both": 1.43,
+     "n_both": 524
+    },
+    {
+     "a": "Finfluencers",
+     "b": "Educational resources",
+     "jaccard": 0.102,
+     "both_pct": 7.0,
+     "expected_jaccard": 0.132,
+     "obs_over_expected_both": 0.79,
+     "n_both": 983
+    },
+    {
+     "a": "Analysis reports",
+     "b": "SEBI/NISM/exchange websites",
+     "jaccard": 0.102,
+     "both_pct": 4.1,
+     "expected_jaccard": 0.079,
+     "obs_over_expected_both": 1.26,
+     "n_both": 560
+    },
+    {
+     "a": "Friends, family, colleagues",
+     "b": "SEBI/NISM/exchange websites",
+     "jaccard": 0.101,
+     "both_pct": 7.3,
+     "expected_jaccard": 0.138,
+     "obs_over_expected_both": 0.75,
+     "n_both": 1017
+    },
+    {
+     "a": "Financial professionals",
+     "b": "SEBI/NISM/exchange websites",
+     "jaccard": 0.1,
+     "both_pct": 4.2,
+     "expected_jaccard": 0.081,
+     "obs_over_expected_both": 1.21,
+     "n_both": 588
+    },
+    {
+     "a": "Financial professionals",
+     "b": "Company-run education",
+     "jaccard": 0.098,
+     "both_pct": 3.8,
+     "expected_jaccard": 0.072,
+     "obs_over_expected_both": 1.33,
+     "n_both": 554
+    },
+    {
+     "a": "Online communities",
+     "b": "Analysis reports",
+     "jaccard": 0.097,
+     "both_pct": 5.0,
+     "expected_jaccard": 0.106,
+     "obs_over_expected_both": 0.92,
+     "n_both": 681
+    },
+    {
+     "a": "Financial professionals",
+     "b": "Educational resources",
+     "jaccard": 0.096,
+     "both_pct": 4.1,
+     "expected_jaccard": 0.082,
+     "obs_over_expected_both": 1.16,
+     "n_both": 562
+    },
+    {
+     "a": "Educational resources",
+     "b": "SEBI/NISM/exchange websites",
+     "jaccard": 0.092,
+     "both_pct": 3.4,
+     "expected_jaccard": 0.071,
+     "obs_over_expected_both": 1.28,
+     "n_both": 462
+    },
+    {
+     "a": "Online communities",
+     "b": "Institution-run education",
+     "jaccard": 0.09,
+     "both_pct": 4.1,
+     "expected_jaccard": 0.083,
+     "obs_over_expected_both": 1.07,
+     "n_both": 569
+    },
+    {
+     "a": "SEBI/NISM/exchange websites",
+     "b": "Company-run education",
+     "jaccard": 0.09,
+     "both_pct": 3.1,
+     "expected_jaccard": 0.063,
+     "obs_over_expected_both": 1.4,
+     "n_both": 442
+    },
+    {
+     "a": "Online communities",
+     "b": "Financial news & blogs",
+     "jaccard": 0.089,
+     "both_pct": 4.8,
+     "expected_jaccard": 0.116,
+     "obs_over_expected_both": 0.78,
+     "n_both": 663
+    },
+    {
+     "a": "Online communities",
+     "b": "Financial professionals",
+     "jaccard": 0.089,
+     "both_pct": 4.7,
+     "expected_jaccard": 0.111,
+     "obs_over_expected_both": 0.82,
+     "n_both": 684
+    },
+    {
+     "a": "Friends, family, colleagues",
+     "b": "Company-run education",
+     "jaccard": 0.088,
+     "both_pct": 6.2,
+     "expected_jaccard": 0.118,
+     "obs_over_expected_both": 0.76,
+     "n_both": 863
+    },
+    {
+     "a": "Educational resources",
+     "b": "Company-run education",
+     "jaccard": 0.087,
+     "both_pct": 3.0,
+     "expected_jaccard": 0.063,
+     "obs_over_expected_both": 1.35,
+     "n_both": 424
+    },
+    {
+     "a": "Finfluencers",
+     "b": "Company-run education",
+     "jaccard": 0.084,
+     "both_pct": 5.6,
+     "expected_jaccard": 0.112,
+     "obs_over_expected_both": 0.77,
+     "n_both": 801
+    },
+    {
+     "a": "Online communities",
+     "b": "Company-run education",
+     "jaccard": 0.084,
+     "both_pct": 3.8,
+     "expected_jaccard": 0.081,
+     "obs_over_expected_both": 1.03,
+     "n_both": 528
+    },
+    {
+     "a": "Finfluencers",
+     "b": "Institution-run education",
+     "jaccard": 0.083,
+     "both_pct": 5.6,
+     "expected_jaccard": 0.115,
+     "obs_over_expected_both": 0.74,
+     "n_both": 775
+    },
+    {
+     "a": "Online communities",
+     "b": "Educational resources",
+     "jaccard": 0.082,
+     "both_pct": 4.0,
+     "expected_jaccard": 0.093,
+     "obs_over_expected_both": 0.89,
+     "n_both": 553
+    },
+    {
+     "a": "Financial news & blogs",
+     "b": "Financial professionals",
+     "jaccard": 0.081,
+     "both_pct": 4.0,
+     "expected_jaccard": 0.1,
+     "obs_over_expected_both": 0.83,
+     "n_both": 576
+    },
+    {
+     "a": "Online communities",
+     "b": "SEBI/NISM/exchange websites",
+     "jaccard": 0.079,
+     "both_pct": 3.8,
+     "expected_jaccard": 0.093,
+     "obs_over_expected_both": 0.86,
+     "n_both": 550
+    },
+    {
+     "a": "Financial news & blogs",
+     "b": "SEBI/NISM/exchange websites",
+     "jaccard": 0.075,
+     "both_pct": 3.3,
+     "expected_jaccard": 0.085,
+     "obs_over_expected_both": 0.9,
+     "n_both": 481
+    },
+    {
+     "a": "Financial news & blogs",
+     "b": "Analysis reports",
+     "jaccard": 0.073,
+     "both_pct": 3.5,
+     "expected_jaccard": 0.096,
+     "obs_over_expected_both": 0.77,
+     "n_both": 506
+    },
+    {
+     "a": "Financial news & blogs",
+     "b": "Educational resources",
+     "jaccard": 0.072,
+     "both_pct": 3.2,
+     "expected_jaccard": 0.085,
+     "obs_over_expected_both": 0.86,
+     "n_both": 439
+    },
+    {
+     "a": "Friends, family, colleagues",
+     "b": "Institution-run education",
+     "jaccard": 0.071,
+     "both_pct": 5.2,
+     "expected_jaccard": 0.121,
+     "obs_over_expected_both": 0.62,
+     "n_both": 699
+    },
+    {
+     "a": "Financial news & blogs",
+     "b": "Company-run education",
+     "jaccard": 0.071,
+     "both_pct": 3.0,
+     "expected_jaccard": 0.075,
+     "obs_over_expected_both": 0.96,
+     "n_both": 420
+    },
+    {
+     "a": "Financial news & blogs",
+     "b": "Institution-run education",
+     "jaccard": 0.058,
+     "both_pct": 2.5,
+     "expected_jaccard": 0.076,
+     "obs_over_expected_both": 0.77,
+     "n_both": 334
+    },
+    {
+     "a": "Company-run education",
+     "b": "Institution-run education",
+     "jaccard": 0.054,
+     "both_pct": 1.8,
+     "expected_jaccard": 0.058,
+     "obs_over_expected_both": 0.93,
+     "n_both": 242
+    }
+   ]
+  },
+  "Stocks": {
+   "n": 9797,
+   "node_pct": {
+    "Friends, family, colleagues": 58.18,
+    "Finfluencers": 56.91,
+    "Online communities": 37.31,
+    "Financial news & blogs": 28.19,
+    "Financial professionals": 23.5,
+    "Analysis reports": 23.91,
+    "Educational resources": 21.96,
+    "SEBI/NISM/exchange websites": 21.01,
+    "Company-run education": 15.28,
+    "Institution-run education": 13.69
+   },
+   "pairs": [
+    {
+     "a": "Friends, family, colleagues",
+     "b": "Finfluencers",
+     "jaccard": 0.445,
+     "both_pct": 35.4,
+     "expected_jaccard": 0.348,
+     "obs_over_expected_both": 1.19,
+     "n_both": 3380
+    },
+    {
+     "a": "Finfluencers",
+     "b": "Online communities",
+     "jaccard": 0.259,
+     "both_pct": 19.4,
+     "expected_jaccard": 0.231,
+     "obs_over_expected_both": 1.1,
+     "n_both": 1824
+    },
+    {
+     "a": "Friends, family, colleagues",
+     "b": "Financial news & blogs",
+     "jaccard": 0.256,
+     "both_pct": 17.6,
+     "expected_jaccard": 0.182,
+     "obs_over_expected_both": 1.32,
+     "n_both": 1730
+    },
+    {
+     "a": "Friends, family, colleagues",
+     "b": "Online communities",
+     "jaccard": 0.251,
+     "both_pct": 19.2,
+     "expected_jaccard": 0.235,
+     "obs_over_expected_both": 1.05,
+     "n_both": 1798
+    },
+    {
+     "a": "Finfluencers",
+     "b": "Financial news & blogs",
+     "jaccard": 0.2,
+     "both_pct": 14.2,
+     "expected_jaccard": 0.179,
+     "obs_over_expected_both": 1.1,
+     "n_both": 1403
+    },
+    {
+     "a": "Friends, family, colleagues",
+     "b": "Financial professionals",
+     "jaccard": 0.14,
+     "both_pct": 10.0,
+     "expected_jaccard": 0.155,
+     "obs_over_expected_both": 0.91,
+     "n_both": 957
+    },
+    {
+     "a": "Finfluencers",
+     "b": "Analysis reports",
+     "jaccard": 0.13,
+     "both_pct": 9.3,
+     "expected_jaccard": 0.155,
+     "obs_over_expected_both": 0.86,
+     "n_both": 904
+    },
+    {
+     "a": "Finfluencers",
+     "b": "Financial professionals",
+     "jaccard": 0.128,
+     "both_pct": 9.1,
+     "expected_jaccard": 0.152,
+     "obs_over_expected_both": 0.86,
+     "n_both": 903
+    },
+    {
+     "a": "Friends, family, colleagues",
+     "b": "Analysis reports",
+     "jaccard": 0.127,
+     "both_pct": 9.2,
+     "expected_jaccard": 0.157,
+     "obs_over_expected_both": 0.83,
+     "n_both": 911
+    },
+    {
+     "a": "Finfluencers",
+     "b": "Educational resources",
+     "jaccard": 0.12,
+     "both_pct": 8.5,
+     "expected_jaccard": 0.143,
+     "obs_over_expected_both": 0.86,
+     "n_both": 834
+    },
+    {
+     "a": "Friends, family, colleagues",
+     "b": "Educational resources",
+     "jaccard": 0.116,
+     "both_pct": 8.3,
+     "expected_jaccard": 0.145,
+     "obs_over_expected_both": 0.82,
+     "n_both": 803
+    },
+    {
+     "a": "Analysis reports",
+     "b": "Educational resources",
+     "jaccard": 0.116,
+     "both_pct": 4.8,
+     "expected_jaccard": 0.082,
+     "obs_over_expected_both": 1.37,
+     "n_both": 458
+    },
+    {
+     "a": "Finfluencers",
+     "b": "SEBI/NISM/exchange websites",
+     "jaccard": 0.112,
+     "both_pct": 7.8,
+     "expected_jaccard": 0.138,
+     "obs_over_expected_both": 0.83,
+     "n_both": 786
+    },
+    {
+     "a": "Online communities",
+     "b": "Institution-run education",
+     "jaccard": 0.111,
+     "both_pct": 5.1,
+     "expected_jaccard": 0.073,
+     "obs_over_expected_both": 1.46,
+     "n_both": 508
+    },
+    {
+     "a": "Online communities",
+     "b": "Analysis reports",
+     "jaccard": 0.11,
+     "both_pct": 6.1,
+     "expected_jaccard": 0.115,
+     "obs_over_expected_both": 0.96,
+     "n_both": 590
+    },
+    {
+     "a": "Educational resources",
+     "b": "SEBI/NISM/exchange websites",
+     "jaccard": 0.109,
+     "both_pct": 4.2,
+     "expected_jaccard": 0.075,
+     "obs_over_expected_both": 1.41,
+     "n_both": 420
+    },
+    {
+     "a": "Friends, family, colleagues",
+     "b": "SEBI/NISM/exchange websites",
+     "jaccard": 0.106,
+     "both_pct": 7.6,
+     "expected_jaccard": 0.14,
+     "obs_over_expected_both": 0.78,
+     "n_both": 778
+    },
+    {
+     "a": "Financial professionals",
+     "b": "Analysis reports",
+     "jaccard": 0.103,
+     "both_pct": 4.4,
+     "expected_jaccard": 0.086,
+     "obs_over_expected_both": 1.18,
+     "n_both": 445
+    },
+    {
+     "a": "Analysis reports",
+     "b": "SEBI/NISM/exchange websites",
+     "jaccard": 0.102,
+     "both_pct": 4.2,
+     "expected_jaccard": 0.079,
+     "obs_over_expected_both": 1.26,
+     "n_both": 407
+    },
+    {
+     "a": "SEBI/NISM/exchange websites",
+     "b": "Company-run education",
+     "jaccard": 0.101,
+     "both_pct": 3.3,
+     "expected_jaccard": 0.06,
+     "obs_over_expected_both": 1.62,
+     "n_both": 346
+    },
+    {
+     "a": "Online communities",
+     "b": "Educational resources",
+     "jaccard": 0.1,
+     "both_pct": 5.4,
+     "expected_jaccard": 0.108,
+     "obs_over_expected_both": 0.94,
+     "n_both": 528
+    },
+    {
+     "a": "Online communities",
+     "b": "Financial professionals",
+     "jaccard": 0.099,
+     "both_pct": 5.5,
+     "expected_jaccard": 0.113,
+     "obs_over_expected_both": 0.88,
+     "n_both": 538
+    },
+    {
+     "a": "Analysis reports",
+     "b": "Company-run education",
+     "jaccard": 0.099,
+     "both_pct": 3.5,
+     "expected_jaccard": 0.064,
+     "obs_over_expected_both": 1.51,
+     "n_both": 355
+    },
+    {
+     "a": "Financial professionals",
+     "b": "Educational resources",
+     "jaccard": 0.098,
+     "both_pct": 4.1,
+     "expected_jaccard": 0.081,
+     "obs_over_expected_both": 1.19,
+     "n_both": 403
+    },
+    {
+     "a": "Financial professionals",
+     "b": "SEBI/NISM/exchange websites",
+     "jaccard": 0.098,
+     "both_pct": 4.0,
+     "expected_jaccard": 0.079,
+     "obs_over_expected_both": 1.22,
+     "n_both": 391
+    },
+    {
+     "a": "Online communities",
+     "b": "Financial news & blogs",
+     "jaccard": 0.097,
+     "both_pct": 5.8,
+     "expected_jaccard": 0.131,
+     "obs_over_expected_both": 0.77,
+     "n_both": 578
+    },
+    {
+     "a": "Financial news & blogs",
+     "b": "Financial professionals",
+     "jaccard": 0.09,
+     "both_pct": 4.3,
+     "expected_jaccard": 0.095,
+     "obs_over_expected_both": 0.95,
+     "n_both": 424
+    },
+    {
+     "a": "Online communities",
+     "b": "SEBI/NISM/exchange websites",
+     "jaccard": 0.089,
+     "both_pct": 4.8,
+     "expected_jaccard": 0.104,
+     "obs_over_expected_both": 0.87,
+     "n_both": 465
+    },
+    {
+     "a": "Financial professionals",
+     "b": "Company-run education",
+     "jaccard": 0.088,
+     "both_pct": 3.1,
+     "expected_jaccard": 0.063,
+     "obs_over_expected_both": 1.36,
+     "n_both": 334
+    },
+    {
+     "a": "Educational resources",
+     "b": "Company-run education",
+     "jaccard": 0.086,
+     "both_pct": 3.0,
+     "expected_jaccard": 0.061,
+     "obs_over_expected_both": 1.38,
+     "n_both": 300
+    },
+    {
+     "a": "Analysis reports",
+     "b": "Institution-run education",
+     "jaccard": 0.084,
+     "both_pct": 2.9,
+     "expected_jaccard": 0.059,
+     "obs_over_expected_both": 1.39,
+     "n_both": 299
+    },
+    {
+     "a": "SEBI/NISM/exchange websites",
+     "b": "Institution-run education",
+     "jaccard": 0.082,
+     "both_pct": 2.6,
+     "expected_jaccard": 0.055,
+     "obs_over_expected_both": 1.44,
+     "n_both": 248
+    },
+    {
+     "a": "Friends, family, colleagues",
+     "b": "Company-run education",
+     "jaccard": 0.078,
+     "both_pct": 5.3,
+     "expected_jaccard": 0.104,
+     "obs_over_expected_both": 0.77,
+     "n_both": 493
+    },
+    {
+     "a": "Financial news & blogs",
+     "b": "SEBI/NISM/exchange websites",
+     "jaccard": 0.077,
+     "both_pct": 3.5,
+     "expected_jaccard": 0.088,
+     "obs_over_expected_both": 0.89,
+     "n_both": 364
+    },
+    {
+     "a": "Finfluencers",
+     "b": "Company-run education",
+     "jaccard": 0.076,
+     "both_pct": 5.1,
+     "expected_jaccard": 0.103,
+     "obs_over_expected_both": 0.76,
+     "n_both": 494
+    },
+    {
+     "a": "Finfluencers",
+     "b": "Institution-run education",
+     "jaccard": 0.076,
+     "both_pct": 5.0,
+     "expected_jaccard": 0.093,
+     "obs_over_expected_both": 0.83,
+     "n_both": 490
+    },
+    {
+     "a": "Educational resources",
+     "b": "Institution-run education",
+     "jaccard": 0.075,
+     "both_pct": 2.5,
+     "expected_jaccard": 0.057,
+     "obs_over_expected_both": 1.3,
+     "n_both": 252
+    },
+    {
+     "a": "Financial professionals",
+     "b": "Institution-run education",
+     "jaccard": 0.074,
+     "both_pct": 2.6,
+     "expected_jaccard": 0.059,
+     "obs_over_expected_both": 1.25,
+     "n_both": 261
+    },
+    {
+     "a": "Financial news & blogs",
+     "b": "Analysis reports",
+     "jaccard": 0.071,
+     "both_pct": 3.4,
+     "expected_jaccard": 0.096,
+     "obs_over_expected_both": 0.75,
+     "n_both": 376
+    },
+    {
+     "a": "Online communities",
+     "b": "Company-run education",
+     "jaccard": 0.07,
+     "both_pct": 3.5,
+     "expected_jaccard": 0.08,
+     "obs_over_expected_both": 0.88,
+     "n_both": 357
+    },
+    {
+     "a": "Financial news & blogs",
+     "b": "Educational resources",
+     "jaccard": 0.068,
+     "both_pct": 3.2,
+     "expected_jaccard": 0.091,
+     "obs_over_expected_both": 0.77,
+     "n_both": 318
+    },
+    {
+     "a": "Financial news & blogs",
+     "b": "Company-run education",
+     "jaccard": 0.061,
+     "both_pct": 2.5,
+     "expected_jaccard": 0.07,
+     "obs_over_expected_both": 0.89,
+     "n_both": 258
+    },
+    {
+     "a": "Friends, family, colleagues",
+     "b": "Institution-run education",
+     "jaccard": 0.054,
+     "both_pct": 3.7,
+     "expected_jaccard": 0.094,
+     "obs_over_expected_both": 0.59,
+     "n_both": 358
+    },
+    {
+     "a": "Financial news & blogs",
+     "b": "Institution-run education",
+     "jaccard": 0.046,
+     "both_pct": 1.8,
+     "expected_jaccard": 0.064,
+     "obs_over_expected_both": 0.73,
+     "n_both": 183
+    },
+    {
+     "a": "Company-run education",
+     "b": "Institution-run education",
+     "jaccard": 0.044,
+     "both_pct": 1.2,
+     "expected_jaccard": 0.047,
+     "obs_over_expected_both": 0.95,
+     "n_both": 129
+    }
+   ]
+  },
+  "corr_jaccard_MF_vs_Stocks": 0.977,
+  "corr_lift_MF_vs_Stocks": 0.916
+ },
+ "task6_finfluencers": {
+  "responses": 13102,
+  "people": 11912,
+  "credible": {
+   "pct": 93.37,
+   "lo": 92.5,
+   "hi": 94.25,
+   "n": 13102
+  },
+  "mostly_or_very": {
+   "pct": 27.14,
+   "lo": 24.47,
+   "hi": 29.81,
+   "n": 13102
+  },
+  "rely_any": {
+   "pct": 61.5,
+   "lo": 57.99,
+   "hi": 65.0,
+   "n": 13102
+  },
+  "rely_most": {
+   "pct": 23.28,
+   "lo": 20.94,
+   "hi": 25.62,
+   "n": 13102
+  },
+  "credibility_dist": {
+   "Not credible at all": {
+    "pct": 6.63,
+    "lo": 5.75,
+    "hi": 7.5,
+    "n": 13102
+   },
+   "Somewhat credible": {
+    "pct": 66.23,
+    "lo": 63.62,
+    "hi": 68.85,
+    "n": 13102
+   },
+   "Mostly credible": {
+    "pct": 18.51,
+    "lo": 16.74,
+    "hi": 20.28,
+    "n": 13102
+   },
+   "Very credible": {
+    "pct": 8.63,
+    "lo": 7.13,
+    "hi": 10.13,
+    "n": 13102
+   }
+  },
+  "crosstab": [
+   {
+    "credibility": "Not credible at all",
+    "any": {
+     "pct": 58.4,
+     "lo": 52.83,
+     "hi": 63.97,
+     "n": 854
+    },
+    "most": {
+     "pct": 29.76,
+     "lo": 24.66,
+     "hi": 34.87,
+     "n": 854
+    }
+   },
+   {
+    "credibility": "Somewhat credible",
+    "any": {
+     "pct": 59.49,
+     "lo": 55.92,
+     "hi": 63.06,
+     "n": 8612
+    },
+    "most": {
+     "pct": 20.4,
+     "lo": 17.87,
+     "hi": 22.93,
+     "n": 8612
+    }
+   },
+   {
+    "credibility": "Mostly credible",
+    "any": {
+     "pct": 64.84,
+     "lo": 58.83,
+     "hi": 70.85,
+     "n": 2506
+    },
+    "most": {
+     "pct": 23.02,
+     "lo": 19.82,
+     "hi": 26.21,
+     "n": 2506
+    }
+   },
+   {
+    "credibility": "Very credible",
+    "any": {
+     "pct": 72.11,
+     "lo": 65.5,
+     "hi": 78.72,
+     "n": 1130
+    },
+    "most": {
+     "pct": 40.92,
+     "lo": 34.48,
+     "hi": 47.36,
+     "n": 1130
+    }
+   }
+  ],
+  "crosstab_mf": [
+   {
+    "credibility": "Not credible at all",
+    "any": {
+     "pct": 58.87,
+     "lo": 51.72,
+     "hi": 66.02,
+     "n": 480
+    },
+    "most": {
+     "pct": 29.58,
+     "lo": 23.79,
+     "hi": 35.37,
+     "n": 480
+    }
+   },
+   {
+    "credibility": "Somewhat credible",
+    "any": {
+     "pct": 57.55,
+     "lo": 53.93,
+     "hi": 61.16,
+     "n": 4898
+    },
+    "most": {
+     "pct": 18.69,
+     "lo": 16.15,
+     "hi": 21.23,
+     "n": 4898
+    }
+   },
+   {
+    "credibility": "Mostly credible",
+    "any": {
+     "pct": 66.74,
+     "lo": 60.72,
+     "hi": 72.75,
+     "n": 1336
+    },
+    "most": {
+     "pct": 25.77,
+     "lo": 22.23,
+     "hi": 29.3,
+     "n": 1336
+    }
+   },
+   {
+    "credibility": "Very credible",
+    "any": {
+     "pct": 73.42,
+     "lo": 66.86,
+     "hi": 79.97,
+     "n": 646
+    },
+    "most": {
+     "pct": 42.96,
+     "lo": 35.27,
+     "hi": 50.65,
+     "n": 646
+    }
+   }
+  ],
+  "crosstab_stocks": [
+   {
+    "credibility": "Not credible at all",
+    "any": {
+     "pct": 58.71,
+     "lo": 50.96,
+     "hi": 66.45,
+     "n": 318
+    },
+    "most": {
+     "pct": 30.3,
+     "lo": 22.17,
+     "hi": 38.43,
+     "n": 318
+    }
+   },
+   {
+    "credibility": "Somewhat credible",
+    "any": {
+     "pct": 61.67,
+     "lo": 57.29,
+     "hi": 66.05,
+     "n": 3299
+    },
+    "most": {
+     "pct": 22.18,
+     "lo": 18.58,
+     "hi": 25.78,
+     "n": 3299
+    }
+   },
+   {
+    "credibility": "Mostly credible",
+    "any": {
+     "pct": 61.9,
+     "lo": 54.64,
+     "hi": 69.16,
+     "n": 1038
+    },
+    "most": {
+     "pct": 19.62,
+     "lo": 15.51,
+     "hi": 23.73,
+     "n": 1038
+    }
+   },
+   {
+    "credibility": "Very credible",
+    "any": {
+     "pct": 69.89,
+     "lo": 60.73,
+     "hi": 79.05,
+     "n": 412
+    },
+    "most": {
+     "pct": 36.71,
+     "lo": 29.61,
+     "hi": 43.82,
+     "n": 412
+    }
+   }
+  ],
+  "diff_most_high_vs_somewhat": {
+   "diff_pp": 8.31,
+   "lo": 4.2,
+   "hi": 12.42
+  },
+  "diff_any_high_vs_somewhat": {
+   "diff_pp": 7.66,
+   "lo": 2.5,
+   "hi": 12.82
+  },
+  "knowledge_overall_medium_high": {
+   "pct": 35.44,
+   "lo": 31.59,
+   "hi": 39.3,
+   "n": 21300
+  },
+  "by_profile": [
+   {
+    "profile": "Informal only",
+    "share": {
+     "pct": 10.46,
+     "lo": 9.09,
+     "hi": 11.84,
+     "n": 21184
+    },
+    "medium_high": {
+     "pct": 33.8,
+     "lo": 29.36,
+     "hi": 38.25,
+     "n": 2082
+    },
+    "inflation_correct": {
+     "pct": 36.81,
+     "lo": 32.25,
+     "hi": 41.37,
+     "n": 2082
+    }
+   },
+   {
+    "profile": "Mixed",
+    "share": {
+     "pct": 79.79,
+     "lo": 78.66,
+     "hi": 80.91,
+     "n": 21184
+    },
+    "medium_high": {
+     "pct": 35.81,
+     "lo": 31.86,
+     "hi": 39.76,
+     "n": 17019
+    },
+    "inflation_correct": {
+     "pct": 40.3,
+     "lo": 36.57,
+     "hi": 44.04,
+     "n": 17019
+    }
+   },
+   {
+    "profile": "No informal source",
+    "share": {
+     "pct": 9.75,
+     "lo": 8.68,
+     "hi": 10.82,
+     "n": 21184
+    },
+    "medium_high": {
+     "pct": 34.12,
+     "lo": 28.0,
+     "hi": 40.24,
+     "n": 2083
+    },
+    "inflation_correct": {
+     "pct": 39.02,
+     "lo": 33.29,
+     "hi": 44.75,
+     "n": 2083
+    }
+   }
+  ],
+  "by_finfluencer_use": [
+   {
+    "uses": "Yes",
+    "medium_high": {
+     "pct": 36.21,
+     "lo": 32.85,
+     "hi": 39.56,
+     "n": 12679
+    },
+    "inflation_correct": {
+     "pct": 40.28,
+     "lo": 37.06,
+     "hi": 43.49,
+     "n": 12679
+    }
+   },
+   {
+    "uses": "No",
+    "medium_high": {
+     "pct": 34.29,
+     "lo": 29.31,
+     "hi": 39.26,
+     "n": 8505
+    },
+    "inflation_correct": {
+     "pct": 39.12,
+     "lo": 34.38,
+     "hi": 43.85,
+     "n": 8505
+    }
+   }
+  ],
+  "diff_informal_only_vs_rest": {
+   "diff_pp": -1.83,
+   "lo": -6.64,
+   "hi": 2.99
+  },
+  "by_official_use": [
+   {
+    "uses": "Yes",
+    "medium_high": {
+     "pct": 36.35,
+     "lo": 31.34,
+     "hi": 41.37,
+     "n": 7793
+    },
+    "inflation_correct": {
+     "pct": 40.51,
+     "lo": 35.82,
+     "hi": 45.19,
+     "n": 7793
+    }
+   },
+   {
+    "uses": "No",
+    "medium_high": {
+     "pct": 34.92,
+     "lo": 31.49,
+     "hi": 38.34,
+     "n": 13391
+    },
+    "inflation_correct": {
+     "pct": 39.42,
+     "lo": 36.1,
+     "hi": 42.74,
+     "n": 13391
+    }
+   }
+  ],
+  "adjusted_mh": {
+   "n": 21184,
+   "clusters": 1131,
+   "mcfadden_r2": 0.0564,
+   "auc": 0.6598,
+   "ame": [
+    {
+     "var": "profile",
+     "level": "Informal only",
+     "ref": "Mixed",
+     "ame_pp": 0.56,
+     "lo": -3.71,
+     "hi": 4.83,
+     "odds_ratio": 1.03
+    },
+    {
+     "var": "profile",
+     "level": "No informal source",
+     "ref": "Mixed",
+     "ame_pp": -1.35,
+     "lo": -4.39,
+     "hi": 1.69,
+     "odds_ratio": 0.94
+    }
+   ]
+  },
+  "adjusted_infl": {
+   "n": 21184,
+   "clusters": 1131,
+   "mcfadden_r2": 0.0379,
+   "auc": 0.6313,
+   "ame": [
+    {
+     "var": "profile",
+     "level": "Informal only",
+     "ref": "Mixed",
+     "ame_pp": -1.78,
+     "lo": -6.15,
+     "hi": 2.59,
+     "odds_ratio": 0.92
+    },
+    {
+     "var": "profile",
+     "level": "No informal source",
+     "ref": "Mixed",
+     "ame_pp": -1.51,
+     "lo": -4.64,
+     "hi": 1.63,
+     "odds_ratio": 0.94
+    }
+   ]
+  }
+ },
+ "task7_barriers": {
+  "responses": 44746,
+  "people": 21937,
+  "n_qfl_investors_routed_here": 116,
+  "overall": [
+   {
+    "barrier": "Complexity & information gaps",
+    "pooled": {
+     "pct": 74.11,
+     "lo": 72.98,
+     "hi": 75.24,
+     "n": 44746
+    },
+    "base_weighted_avg": 74.13,
+    "published": 74,
+    "by_product": {
+     "MF/ETF": 72.44,
+     "Stocks": 75.51,
+     "F&O": 73.47,
+     "REITs/InvITs": 74.41,
+     "Corporate bonds": 78.7,
+     "AIF": 73.65
+    }
+   },
+   {
+    "barrier": "Risk & return concerns",
+    "pooled": {
+     "pct": 73.43,
+     "lo": 72.38,
+     "hi": 74.49,
+     "n": 44746
+    },
+    "base_weighted_avg": 73.39,
+    "published": 73,
+    "by_product": {
+     "MF/ETF": 73.92,
+     "Stocks": 73.71,
+     "F&O": 70.57,
+     "REITs/InvITs": 73.94,
+     "Corporate bonds": 70.33,
+     "AIF": 73.07
+    }
+   },
+   {
+    "barrier": "Trust & transparency",
+    "pooled": {
+     "pct": 50.66,
+     "lo": 49.78,
+     "hi": 51.54,
+     "n": 44746
+    },
+    "base_weighted_avg": 50.67,
+    "published": 51,
+    "by_product": {
+     "MF/ETF": 54.9,
+     "Stocks": 45.94,
+     "F&O": 55.04,
+     "REITs/InvITs": 50.53,
+     "Corporate bonds": 43.17,
+     "AIF": 51.17
+    }
+   },
+   {
+    "barrier": "Cost",
+    "pooled": {
+     "pct": 26.22,
+     "lo": 25.11,
+     "hi": 27.33,
+     "n": 44746
+    },
+    "base_weighted_avg": 26.1,
+    "published": 26,
+    "by_product": {
+     "MF/ETF": 23.53,
+     "Stocks": 32.01,
+     "F&O": 14.35,
+     "REITs/InvITs": 22.28,
+     "Corporate bonds": 31.88,
+     "AIF": 23.09
+    }
+   },
+   {
+    "barrier": "Fear of losing money",
+    "pooled": {
+     "pct": 34.23,
+     "lo": 32.86,
+     "hi": 35.6,
+     "n": 44746
+    },
+    "base_weighted_avg": 34.06,
+    "published": 34,
+    "by_product": {
+     "MF/ETF": 35.11,
+     "Stocks": 37.39,
+     "F&O": 27.81,
+     "REITs/InvITs": 28.33,
+     "Corporate bonds": 25.82,
+     "AIF": 32.25
+    }
+   },
+   {
+    "barrier": "Doesn't know how product works",
+    "pooled": {
+     "pct": 27.79,
+     "lo": 26.85,
+     "hi": 28.74,
+     "n": 44746
+    },
+    "base_weighted_avg": 27.72,
+    "published": 28,
+    "by_product": {
+     "MF/ETF": 27.02,
+     "Stocks": 30.86,
+     "F&O": 26.13,
+     "REITs/InvITs": 24.28,
+     "Corporate bonds": 26.13,
+     "AIF": 22.2
+    }
+   },
+   {
+    "barrier": "Doesn't know how to start",
+    "pooled": {
+     "pct": 26.7,
+     "lo": 25.78,
+     "hi": 27.62,
+     "n": 44746
+    },
+    "base_weighted_avg": 26.71,
+    "published": 27,
+    "by_product": {
+     "MF/ETF": 27.26,
+     "Stocks": 26.0,
+     "F&O": 26.43,
+     "REITs/InvITs": 25.57,
+     "Corporate bonds": 28.27,
+     "AIF": 27.94
+    }
+   },
+   {
+    "barrier": "Information overload",
+    "pooled": {
+     "pct": 20.0,
+     "lo": 19.05,
+     "hi": 20.95,
+     "n": 44746
+    },
+    "base_weighted_avg": 20.11,
+    "published": 20,
+    "by_product": {
+     "MF/ETF": 17.7,
+     "Stocks": 19.55,
+     "F&O": 22.41,
+     "REITs/InvITs": 24.34,
+     "Corporate bonds": 27.1,
+     "AIF": 24.77
+    }
+   },
+   {
+    "barrier": "Not enough money",
+    "pooled": {
+     "pct": 11.39,
+     "lo": 10.58,
+     "hi": 12.19,
+     "n": 44746
+    },
+    "base_weighted_avg": 11.31,
+    "published": 11,
+    "by_product": {
+     "MF/ETF": 12.89,
+     "Stocks": 11.84,
+     "F&O": 8.59,
+     "REITs/InvITs": 7.68,
+     "Corporate bonds": 9.1,
+     "AIF": 7.53
+    }
+   }
+  ],
+  "split": [
+   {
+    "segment": "Area",
+    "level": "Urban",
+    "responses": 27096,
+    "people": 12712,
+    "Complexity & information gaps": {
+     "pct": 74.88,
+     "lo": 73.29,
+     "hi": 76.47,
+     "n": 27096
+    },
+    "Risk & return concerns": {
+     "pct": 74.32,
+     "lo": 72.75,
+     "hi": 75.89,
+     "n": 27096
+    },
+    "Trust & transparency": {
+     "pct": 51.58,
+     "lo": 50.47,
+     "hi": 52.68,
+     "n": 27096
+    },
+    "Cost": {
+     "pct": 28.39,
+     "lo": 26.85,
+     "hi": 29.93,
+     "n": 27096
+    },
+    "Fear of losing money": {
+     "pct": 32.99,
+     "lo": 30.77,
+     "hi": 35.21,
+     "n": 27096
+    },
+    "Doesn't know how product works": {
+     "pct": 26.97,
+     "lo": 25.53,
+     "hi": 28.41,
+     "n": 27096
+    },
+    "Doesn't know how to start": {
+     "pct": 24.36,
+     "lo": 23.27,
+     "hi": 25.46,
+     "n": 27096
+    },
+    "Information overload": {
+     "pct": 19.45,
+     "lo": 18.04,
+     "hi": 20.86,
+     "n": 27096
+    },
+    "Not enough money": {
+     "pct": 10.42,
+     "lo": 9.33,
+     "hi": 11.5,
+     "n": 27096
+    }
+   },
+   {
+    "segment": "Area",
+    "level": "Rural",
+    "responses": 17650,
+    "people": 9225,
+    "Complexity & information gaps": {
+     "pct": 73.45,
+     "lo": 71.84,
+     "hi": 75.06,
+     "n": 17650
+    },
+    "Risk & return concerns": {
+     "pct": 72.67,
+     "lo": 71.24,
+     "hi": 74.09,
+     "n": 17650
+    },
+    "Trust & transparency": {
+     "pct": 49.87,
+     "lo": 48.57,
+     "hi": 51.17,
+     "n": 17650
+    },
+    "Cost": {
+     "pct": 24.35,
+     "lo": 22.87,
+     "hi": 25.83,
+     "n": 17650
+    },
+    "Fear of losing money": {
+     "pct": 35.3,
+     "lo": 33.64,
+     "hi": 36.95,
+     "n": 17650
+    },
+    "Doesn't know how product works": {
+     "pct": 28.5,
+     "lo": 27.29,
+     "hi": 29.72,
+     "n": 17650
+    },
+    "Doesn't know how to start": {
+     "pct": 28.71,
+     "lo": 27.42,
+     "hi": 30.01,
+     "n": 17650
+    },
+    "Information overload": {
+     "pct": 20.47,
+     "lo": 19.21,
+     "hi": 21.74,
+     "n": 17650
+    },
+    "Not enough money": {
+     "pct": 12.22,
+     "lo": 11.07,
+     "hi": 13.37,
+     "n": 17650
+    }
+   },
+   {
+    "segment": "Gender",
+    "level": "Male",
+    "responses": 29842,
+    "people": 14543,
+    "Complexity & information gaps": {
+     "pct": 73.97,
+     "lo": 72.69,
+     "hi": 75.25,
+     "n": 29842
+    },
+    "Risk & return concerns": {
+     "pct": 73.81,
+     "lo": 72.66,
+     "hi": 74.96,
+     "n": 29842
+    },
+    "Trust & transparency": {
+     "pct": 51.01,
+     "lo": 50.04,
+     "hi": 51.98,
+     "n": 29842
+    },
+    "Cost": {
+     "pct": 25.63,
+     "lo": 24.42,
+     "hi": 26.85,
+     "n": 29842
+    },
+    "Fear of losing money": {
+     "pct": 34.21,
+     "lo": 32.91,
+     "hi": 35.52,
+     "n": 29842
+    },
+    "Doesn't know how product works": {
+     "pct": 27.79,
+     "lo": 26.77,
+     "hi": 28.81,
+     "n": 29842
+    },
+    "Doesn't know how to start": {
+     "pct": 26.95,
+     "lo": 25.95,
+     "hi": 27.95,
+     "n": 29842
+    },
+    "Information overload": {
+     "pct": 21.15,
+     "lo": 20.12,
+     "hi": 22.18,
+     "n": 29842
+    },
+    "Not enough money": {
+     "pct": 10.13,
+     "lo": 9.3,
+     "hi": 10.95,
+     "n": 29842
+    }
+   },
+   {
+    "segment": "Gender",
+    "level": "Female",
+    "responses": 14904,
+    "people": 7394,
+    "Complexity & information gaps": {
+     "pct": 74.39,
+     "lo": 72.88,
+     "hi": 75.9,
+     "n": 14904
+    },
+    "Risk & return concerns": {
+     "pct": 72.7,
+     "lo": 71.16,
+     "hi": 74.24,
+     "n": 14904
+    },
+    "Trust & transparency": {
+     "pct": 49.99,
+     "lo": 48.56,
+     "hi": 51.42,
+     "n": 14904
+    },
+    "Cost": {
+     "pct": 27.34,
+     "lo": 25.73,
+     "hi": 28.95,
+     "n": 14904
+    },
+    "Fear of losing money": {
+     "pct": 34.26,
+     "lo": 32.0,
+     "hi": 36.53,
+     "n": 14904
+    },
+    "Doesn't know how product works": {
+     "pct": 27.81,
+     "lo": 26.29,
+     "hi": 29.33,
+     "n": 14904
+    },
+    "Doesn't know how to start": {
+     "pct": 26.22,
+     "lo": 24.85,
+     "hi": 27.6,
+     "n": 14904
+    },
+    "Information overload": {
+     "pct": 17.78,
+     "lo": 16.53,
+     "hi": 19.03,
+     "n": 14904
+    },
+    "Not enough money": {
+     "pct": 13.82,
+     "lo": 12.52,
+     "hi": 15.11,
+     "n": 14904
+    }
+   },
+   {
+    "segment": "NCCS",
+    "level": "A",
+    "responses": 24388,
+    "people": 11366,
+    "Complexity & information gaps": {
+     "pct": 74.81,
+     "lo": 73.36,
+     "hi": 76.27,
+     "n": 24388
+    },
+    "Risk & return concerns": {
+     "pct": 72.17,
+     "lo": 70.69,
+     "hi": 73.64,
+     "n": 24388
+    },
+    "Trust & transparency": {
+     "pct": 50.71,
+     "lo": 49.47,
+     "hi": 51.96,
+     "n": 24388
+    },
+    "Cost": {
+     "pct": 25.0,
+     "lo": 23.72,
+     "hi": 26.28,
+     "n": 24388
+    },
+    "Fear of losing money": {
+     "pct": 31.25,
+     "lo": 29.53,
+     "hi": 32.96,
+     "n": 24388
+    },
+    "Doesn't know how product works": {
+     "pct": 27.44,
+     "lo": 26.31,
+     "hi": 28.58,
+     "n": 24388
+    },
+    "Doesn't know how to start": {
+     "pct": 27.06,
+     "lo": 25.97,
+     "hi": 28.16,
+     "n": 24388
+    },
+    "Information overload": {
+     "pct": 22.54,
+     "lo": 21.42,
+     "hi": 23.67,
+     "n": 24388
+    },
+    "Not enough money": {
+     "pct": 8.97,
+     "lo": 8.09,
+     "hi": 9.84,
+     "n": 24388
+    }
+   },
+   {
+    "segment": "NCCS",
+    "level": "B",
+    "responses": 13610,
+    "people": 6927,
+    "Complexity & information gaps": {
+     "pct": 74.42,
+     "lo": 73.0,
+     "hi": 75.83,
+     "n": 13610
+    },
+    "Risk & return concerns": {
+     "pct": 73.52,
+     "lo": 72.16,
+     "hi": 74.87,
+     "n": 13610
+    },
+    "Trust & transparency": {
+     "pct": 50.68,
+     "lo": 49.41,
+     "hi": 51.95,
+     "n": 13610
+    },
+    "Cost": {
+     "pct": 26.63,
+     "lo": 25.17,
+     "hi": 28.08,
+     "n": 13610
+    },
+    "Fear of losing money": {
+     "pct": 34.8,
+     "lo": 33.14,
+     "hi": 36.47,
+     "n": 13610
+    },
+    "Doesn't know how product works": {
+     "pct": 27.86,
+     "lo": 26.69,
+     "hi": 29.03,
+     "n": 13610
+    },
+    "Doesn't know how to start": {
+     "pct": 26.6,
+     "lo": 25.26,
+     "hi": 27.93,
+     "n": 13610
+    },
+    "Information overload": {
+     "pct": 19.68,
+     "lo": 18.49,
+     "hi": 20.88,
+     "n": 13610
+    },
+    "Not enough money": {
+     "pct": 11.58,
+     "lo": 10.57,
+     "hi": 12.59,
+     "n": 13610
+    }
+   },
+   {
+    "segment": "NCCS",
+    "level": "C/D/E",
+    "responses": 6748,
+    "people": 3644,
+    "Complexity & information gaps": {
+     "pct": 72.87,
+     "lo": 70.93,
+     "hi": 74.82,
+     "n": 6748
+    },
+    "Risk & return concerns": {
+     "pct": 74.77,
+     "lo": 73.01,
+     "hi": 76.52,
+     "n": 6748
+    },
+    "Trust & transparency": {
+     "pct": 50.57,
+     "lo": 49.07,
+     "hi": 52.07,
+     "n": 6748
+    },
+    "Cost": {
+     "pct": 27.02,
+     "lo": 25.22,
+     "hi": 28.82,
+     "n": 6748
+    },
+    "Fear of losing money": {
+     "pct": 36.83,
+     "lo": 34.73,
+     "hi": 38.94,
+     "n": 6748
+    },
+    "Doesn't know how product works": {
+     "pct": 28.1,
+     "lo": 26.33,
+     "hi": 29.87,
+     "n": 6748
+    },
+    "Doesn't know how to start": {
+     "pct": 26.43,
+     "lo": 24.89,
+     "hi": 27.98,
+     "n": 6748
+    },
+    "Information overload": {
+     "pct": 17.53,
+     "lo": 15.96,
+     "hi": 19.11,
+     "n": 6748
+    },
+    "Not enough money": {
+     "pct": 13.88,
+     "lo": 12.39,
+     "hi": 15.37,
+     "n": 6748
+    }
+   }
+  ],
+  "diffs": {
+   "Rural minus urban": {
+    "Complexity & information gaps": {
+     "diff_pp": -1.43,
+     "lo": -3.69,
+     "hi": 0.83
+    },
+    "Risk & return concerns": {
+     "diff_pp": -1.66,
+     "lo": -3.78,
+     "hi": 0.46
+    },
+    "Trust & transparency": {
+     "diff_pp": -1.7,
+     "lo": -3.41,
+     "hi": 0.0
+    },
+    "Cost": {
+     "diff_pp": -4.04,
+     "lo": -6.18,
+     "hi": -1.91
+    },
+    "Fear of losing money": {
+     "diff_pp": 2.31,
+     "lo": -0.46,
+     "hi": 5.08
+    },
+    "Doesn't know how product works": {
+     "diff_pp": 1.53,
+     "lo": -0.35,
+     "hi": 3.41
+    },
+    "Doesn't know how to start": {
+     "diff_pp": 4.35,
+     "lo": 2.65,
+     "hi": 6.05
+    },
+    "Information overload": {
+     "diff_pp": 1.02,
+     "lo": -0.87,
+     "hi": 2.92
+    },
+    "Not enough money": {
+     "diff_pp": 1.8,
+     "lo": 0.22,
+     "hi": 3.39
+    }
+   },
+   "Female minus male": {
+    "Complexity & information gaps": {
+     "diff_pp": 0.42,
+     "lo": -1.2,
+     "hi": 2.04
+    },
+    "Risk & return concerns": {
+     "diff_pp": -1.11,
+     "lo": -2.69,
+     "hi": 0.47
+    },
+    "Trust & transparency": {
+     "diff_pp": -1.02,
+     "lo": -2.57,
+     "hi": 0.53
+    },
+    "Cost": {
+     "diff_pp": 1.71,
+     "lo": 0.02,
+     "hi": 3.4
+    },
+    "Fear of losing money": {
+     "diff_pp": 0.05,
+     "lo": -2.05,
+     "hi": 2.15
+    },
+    "Doesn't know how product works": {
+     "diff_pp": 0.03,
+     "lo": -1.59,
+     "hi": 1.64
+    },
+    "Doesn't know how to start": {
+     "diff_pp": -0.73,
+     "lo": -2.15,
+     "hi": 0.69
+    },
+    "Information overload": {
+     "diff_pp": -3.37,
+     "lo": -4.66,
+     "hi": -2.07
+    },
+    "Not enough money": {
+     "diff_pp": 3.69,
+     "lo": 2.38,
+     "hi": 4.99
+    }
+   },
+   "NCCS C/D/E minus A": {
+    "Complexity & information gaps": {
+     "diff_pp": -1.94,
+     "lo": -4.21,
+     "hi": 0.33
+    },
+    "Risk & return concerns": {
+     "diff_pp": 2.6,
+     "lo": 0.4,
+     "hi": 4.8
+    },
+    "Trust & transparency": {
+     "diff_pp": -0.14,
+     "lo": -2.02,
+     "hi": 1.73
+    },
+    "Cost": {
+     "diff_pp": 2.02,
+     "lo": 0.0,
+     "hi": 4.03
+    },
+    "Fear of losing money": {
+     "diff_pp": 5.59,
+     "lo": 2.96,
+     "hi": 8.21
+    },
+    "Doesn't know how product works": {
+     "diff_pp": 0.66,
+     "lo": -1.26,
+     "hi": 2.57
+    },
+    "Doesn't know how to start": {
+     "diff_pp": -0.63,
+     "lo": -2.39,
+     "hi": 1.12
+    },
+    "Information overload": {
+     "diff_pp": -5.01,
+     "lo": -6.82,
+     "hi": -3.2
+    },
+    "Not enough money": {
+     "diff_pp": 4.91,
+     "lo": 3.3,
+     "hi": 6.52
+    }
+   }
+  }
+ },
+ "task8_case_household": {
+  "cells": [
+   {
+    "occupation": "Skilled worker, artisan or petty trader",
+    "place": "Town under 2 lakh or rural",
+    "n": 1445,
+    "n_aware": 858,
+    "aware": {
+     "pct": 60.65,
+     "lo": 55.66,
+     "hi": 65.64,
+     "n": 1445
+    },
+    "investor": {
+     "pct": 6.66,
+     "lo": 4.89,
+     "hi": 8.43,
+     "n": 1445
+    },
+    "aware_not_investing": {
+     "pct": 89.03,
+     "lo": 86.13,
+     "hi": 91.92,
+     "n": 858
+    }
+   },
+   {
+    "occupation": "Skilled worker, artisan or petty trader",
+    "place": "Town under 2 lakh",
+    "n": 600,
+    "n_aware": 329,
+    "aware": {
+     "pct": 50.79,
+     "lo": 40.57,
+     "hi": 61.02,
+     "n": 600
+    },
+    "investor": {
+     "pct": 5.82,
+     "lo": 3.42,
+     "hi": 8.22,
+     "n": 600
+    },
+    "aware_not_investing": {
+     "pct": 88.54,
+     "lo": 84.18,
+     "hi": 92.91,
+     "n": 329
+    }
+   },
+   {
+    "occupation": "Skilled worker, artisan or petty trader",
+    "place": "Rural",
+    "n": 845,
+    "n_aware": 529,
+    "aware": {
+     "pct": 64.61,
+     "lo": 59.2,
+     "hi": 70.01,
+     "n": 845
+    },
+    "investor": {
+     "pct": 6.99,
+     "lo": 4.7,
+     "hi": 9.28,
+     "n": 845
+    },
+    "aware_not_investing": {
+     "pct": 89.18,
+     "lo": 85.63,
+     "hi": 92.73,
+     "n": 529
+    }
+   },
+   {
+    "occupation": "Skilled worker, artisan or petty trader",
+    "place": "Town under 2 lakh or rural, woman respondent",
+    "n": 175,
+    "n_aware": 88,
+    "aware": {
+     "pct": 47.73,
+     "lo": 38.04,
+     "hi": 57.42,
+     "n": 175
+    },
+    "investor": {
+     "pct": 6.34,
+     "lo": 2.23,
+     "hi": 10.45,
+     "n": 175
+    }
+   },
+   {
+    "occupation": "Skilled worker, artisan or petty trader",
+    "place": "Maharashtra, town under 2 lakh or rural",
+    "n": 99,
+    "n_aware": 67
+   },
+   {
+    "occupation": "Skilled worker, artisan or petty trader",
+    "place": "Maharashtra, all areas",
+    "n": 409,
+    "n_aware": 339,
+    "aware": {
+     "pct": 78.93,
+     "lo": 68.79,
+     "hi": 89.07,
+     "n": 409
+    },
+    "investor": {
+     "pct": 10.16,
+     "lo": 5.85,
+     "hi": 14.47,
+     "n": 409
+    },
+    "aware_not_investing": {
+     "pct": 87.13,
+     "lo": 81.84,
+     "hi": 92.41,
+     "n": 339
+    }
+   },
+   {
+    "occupation": "Same plus own-account business, shop or self-employed professional",
+    "place": "Town under 2 lakh or rural",
+    "n": 2343,
+    "n_aware": 1470,
+    "aware": {
+     "pct": 64.59,
+     "lo": 60.55,
+     "hi": 68.63,
+     "n": 2343
+    },
+    "investor": {
+     "pct": 8.04,
+     "lo": 6.4,
+     "hi": 9.68,
+     "n": 2343
+    },
+    "aware_not_investing": {
+     "pct": 87.56,
+     "lo": 85.03,
+     "hi": 90.09,
+     "n": 1470
+    }
+   },
+   {
+    "occupation": "Same plus own-account business, shop or self-employed professional",
+    "place": "Town under 2 lakh",
+    "n": 863,
+    "n_aware": 491,
+    "aware": {
+     "pct": 54.45,
+     "lo": 45.56,
+     "hi": 63.34,
+     "n": 863
+    },
+    "investor": {
+     "pct": 8.4,
+     "lo": 5.34,
+     "hi": 11.46,
+     "n": 863
+    },
+    "aware_not_investing": {
+     "pct": 84.58,
+     "lo": 79.31,
+     "hi": 89.84,
+     "n": 491
+    }
+   },
+   {
+    "occupation": "Same plus own-account business, shop or self-employed professional",
+    "place": "Rural",
+    "n": 1480,
+    "n_aware": 979,
+    "aware": {
+     "pct": 68.12,
+     "lo": 63.8,
+     "hi": 72.44,
+     "n": 1480
+    },
+    "investor": {
+     "pct": 7.91,
+     "lo": 5.97,
+     "hi": 9.85,
+     "n": 1480
+    },
+    "aware_not_investing": {
+     "pct": 88.39,
+     "lo": 85.53,
+     "hi": 91.25,
+     "n": 979
+    }
+   },
+   {
+    "occupation": "Same plus own-account business, shop or self-employed professional",
+    "place": "Town under 2 lakh or rural, woman respondent",
+    "n": 279,
+    "n_aware": 152,
+    "aware": {
+     "pct": 53.52,
+     "lo": 45.54,
+     "hi": 61.5,
+     "n": 279
+    },
+    "investor": {
+     "pct": 6.29,
+     "lo": 2.77,
+     "hi": 9.82,
+     "n": 279
+    },
+    "aware_not_investing": {
+     "pct": 88.24,
+     "lo": 81.64,
+     "hi": 94.84,
+     "n": 152
+    }
+   },
+   {
+    "occupation": "Same plus own-account business, shop or self-employed professional",
+    "place": "Maharashtra, town under 2 lakh or rural",
+    "n": 162,
+    "n_aware": 109,
+    "aware": {
+     "pct": 71.27,
+     "lo": 62.28,
+     "hi": 80.26,
+     "n": 162
+    },
+    "investor": {
+     "pct": 10.81,
+     "lo": 3.77,
+     "hi": 17.86,
+     "n": 162
+    },
+    "aware_not_investing": {
+     "pct": 84.83,
+     "lo": 75.34,
+     "hi": 94.31,
+     "n": 109
+    }
+   },
+   {
+    "occupation": "Same plus own-account business, shop or self-employed professional",
+    "place": "Maharashtra, all areas",
+    "n": 554,
+    "n_aware": 450,
+    "aware": {
+     "pct": 78.48,
+     "lo": 69.65,
+     "hi": 87.3,
+     "n": 554
+    },
+    "investor": {
+     "pct": 12.15,
+     "lo": 7.42,
+     "hi": 16.88,
+     "n": 554
+    },
+    "aware_not_investing": {
+     "pct": 84.52,
+     "lo": 78.83,
+     "hi": 90.2,
+     "n": 450
+    }
+   }
+  ]
+ },
+ "task9_recourse": {
+  "groups": {
+   "All": {
+    "n": 53357,
+    "Police first": {
+     "pct": 61.55,
+     "lo": 59.67,
+     "hi": 63.44,
+     "n": 53357
+    },
+    "Broker first": {
+     "pct": 21.77,
+     "lo": 20.32,
+     "hi": 23.23,
+     "n": 53357
+    },
+    "SEBI first": {
+     "pct": 14.15,
+     "lo": 12.85,
+     "hi": 15.44,
+     "n": 53357
+    },
+    "Aware of SEBI grievance mechanisms": {
+     "pct": 5.63,
+     "lo": 4.71,
+     "hi": 6.55,
+     "n": 53357
+    },
+    "Names RBI": {
+     "pct": 73.2,
+     "lo": 71.41,
+     "hi": 74.99,
+     "n": 53357
+    },
+    "Names SEBI": {
+     "pct": 21.2,
+     "lo": 19.77,
+     "hi": 22.64,
+     "n": 53357
+    },
+    "Names RBI but not SEBI": {
+     "pct": 54.16,
+     "lo": 52.49,
+     "hi": 55.82,
+     "n": 53357
+    },
+    "Wants fraud/scam training": {
+     "pct": 58.7,
+     "lo": 57.17,
+     "hi": 60.22,
+     "n": 53357
+    }
+   },
+   "Investors": {
+    "n": 21300,
+    "Police first": {
+     "pct": 42.6,
+     "lo": 39.45,
+     "hi": 45.74,
+     "n": 21300
+    },
+    "Broker first": {
+     "pct": 32.27,
+     "lo": 29.84,
+     "hi": 34.71,
+     "n": 21300
+    },
+    "SEBI first": {
+     "pct": 23.94,
+     "lo": 21.18,
+     "hi": 26.7,
+     "n": 21300
+    },
+    "Aware of SEBI grievance mechanisms": {
+     "pct": 19.95,
+     "lo": 17.44,
+     "hi": 22.45,
+     "n": 21300
+    },
+    "Names RBI": {
+     "pct": 83.47,
+     "lo": 81.35,
+     "hi": 85.59,
+     "n": 21300
+    },
+    "Names SEBI": {
+     "pct": 47.03,
+     "lo": 43.65,
+     "hi": 50.42,
+     "n": 21300
+    },
+    "Names RBI but not SEBI": {
+     "pct": 39.73,
+     "lo": 36.77,
+     "hi": 42.7,
+     "n": 21300
+    },
+    "Wants fraud/scam training": {
+     "pct": 60.23,
+     "lo": 58.27,
+     "hi": 62.18,
+     "n": 21300
+    }
+   },
+   "All non-investors": {
+    "n": 32057,
+    "Police first": {
+     "pct": 63.55,
+     "lo": 61.65,
+     "hi": 65.44,
+     "n": 32057
+    },
+    "Broker first": {
+     "pct": 20.67,
+     "lo": 19.18,
+     "hi": 22.16,
+     "n": 32057
+    },
+    "SEBI first": {
+     "pct": 13.12,
+     "lo": 11.83,
+     "hi": 14.41,
+     "n": 32057
+    },
+    "Aware of SEBI grievance mechanisms": {
+     "pct": 4.13,
+     "lo": 3.39,
+     "hi": 4.86,
+     "n": 32057
+    },
+    "Names RBI": {
+     "pct": 72.12,
+     "lo": 70.28,
+     "hi": 73.96,
+     "n": 32057
+    },
+    "Names SEBI": {
+     "pct": 18.49,
+     "lo": 17.2,
+     "hi": 19.78,
+     "n": 32057
+    },
+    "Names RBI but not SEBI": {
+     "pct": 55.67,
+     "lo": 53.97,
+     "hi": 57.37,
+     "n": 32057
+    },
+    "Wants fraud/scam training": {
+     "pct": 58.53,
+     "lo": 56.94,
+     "hi": 60.13,
+     "n": 32057
+    }
+   },
+   "Aware non-investors": {
+    "n": 21821,
+    "Police first": {
+     "pct": 61.05,
+     "lo": 58.85,
+     "hi": 63.24,
+     "n": 21821
+    },
+    "Broker first": {
+     "pct": 22.18,
+     "lo": 20.43,
+     "hi": 23.93,
+     "n": 21821
+    },
+    "SEBI first": {
+     "pct": 14.05,
+     "lo": 12.52,
+     "hi": 15.58,
+     "n": 21821
+    },
+    "Aware of SEBI grievance mechanisms": {
+     "pct": 4.88,
+     "lo": 3.92,
+     "hi": 5.85,
+     "n": 21821
+    },
+    "Names RBI": {
+     "pct": 78.1,
+     "lo": 76.21,
+     "hi": 79.98,
+     "n": 21821
+    },
+    "Names SEBI": {
+     "pct": 24.72,
+     "lo": 23.14,
+     "hi": 26.3,
+     "n": 21821
+    },
+    "Names RBI but not SEBI": {
+     "pct": 55.78,
+     "lo": 53.91,
+     "hi": 57.66,
+     "n": 21821
+    },
+    "Wants fraud/scam training": {
+     "pct": 60.65,
+     "lo": 58.89,
+     "hi": 62.4,
+     "n": 21821
+    }
+   },
+   "Unaware": {
+    "n": 10236,
+    "Police first": {
+     "pct": 67.86,
+     "lo": 65.38,
+     "hi": 70.35,
+     "n": 10236
+    },
+    "Broker first": {
+     "pct": 18.06,
+     "lo": 16.19,
+     "hi": 19.93,
+     "n": 10236
+    },
+    "SEBI first": {
+     "pct": 11.51,
+     "lo": 9.91,
+     "hi": 13.12,
+     "n": 10236
+    },
+    "Aware of SEBI grievance mechanisms": {
+     "pct": 2.82,
+     "lo": 2.21,
+     "hi": 3.42,
+     "n": 10236
+    },
+    "Names RBI": {
+     "pct": 61.8,
+     "lo": 59.18,
+     "hi": 64.42,
+     "n": 10236
+    },
+    "Names SEBI": {
+     "pct": 7.73,
+     "lo": 6.63,
+     "hi": 8.84,
+     "n": 10236
+    },
+    "Names RBI but not SEBI": {
+     "pct": 55.48,
+     "lo": 52.97,
+     "hi": 57.99,
+     "n": 10236
+    },
+    "Wants fraud/scam training": {
+     "pct": 54.89,
+     "lo": 52.65,
+     "hi": 57.12,
+     "n": 10236
+    }
+   },
+   "Urban": {
+    "n": 33069,
+    "Police first": {
+     "pct": 56.03,
+     "lo": 52.84,
+     "hi": 59.22,
+     "n": 33069
+    },
+    "Broker first": {
+     "pct": 24.19,
+     "lo": 21.64,
+     "hi": 26.74,
+     "n": 33069
+    },
+    "SEBI first": {
+     "pct": 16.62,
+     "lo": 14.31,
+     "hi": 18.92,
+     "n": 33069
+    },
+    "Aware of SEBI grievance mechanisms": {
+     "pct": 9.44,
+     "lo": 7.78,
+     "hi": 11.1,
+     "n": 33069
+    },
+    "Names RBI": {
+     "pct": 73.7,
+     "lo": 70.63,
+     "hi": 76.77,
+     "n": 33069
+    },
+    "Names SEBI": {
+     "pct": 24.85,
+     "lo": 22.42,
+     "hi": 27.29,
+     "n": 33069
+    },
+    "Names RBI but not SEBI": {
+     "pct": 51.3,
+     "lo": 48.56,
+     "hi": 54.04,
+     "n": 33069
+    },
+    "Wants fraud/scam training": {
+     "pct": 56.77,
+     "lo": 54.41,
+     "hi": 59.13,
+     "n": 33069
+    }
+   },
+   "Rural": {
+    "n": 20288,
+    "Police first": {
+     "pct": 65.28,
+     "lo": 63.17,
+     "hi": 67.39,
+     "n": 20288
+    },
+    "Broker first": {
+     "pct": 20.14,
+     "lo": 18.45,
+     "hi": 21.84,
+     "n": 20288
+    },
+    "SEBI first": {
+     "pct": 12.48,
+     "lo": 11.04,
+     "hi": 13.93,
+     "n": 20288
+    },
+    "Aware of SEBI grievance mechanisms": {
+     "pct": 3.06,
+     "lo": 2.61,
+     "hi": 3.52,
+     "n": 20288
+    },
+    "Names RBI": {
+     "pct": 72.86,
+     "lo": 70.71,
+     "hi": 75.0,
+     "n": 20288
+    },
+    "Names SEBI": {
+     "pct": 18.74,
+     "lo": 17.2,
+     "hi": 20.29,
+     "n": 20288
+    },
+    "Names RBI but not SEBI": {
+     "pct": 56.08,
+     "lo": 54.02,
+     "hi": 58.14,
+     "n": 20288
+    },
+    "Wants fraud/scam training": {
+     "pct": 59.99,
+     "lo": 58.05,
+     "hi": 61.94,
+     "n": 20288
+    }
+   },
+   "Low knowledge": {
+    "n": 39544,
+    "Police first": {
+     "pct": 62.55,
+     "lo": 60.57,
+     "hi": 64.54,
+     "n": 39544
+    },
+    "Broker first": {
+     "pct": 20.98,
+     "lo": 19.4,
+     "hi": 22.56,
+     "n": 39544
+    },
+    "SEBI first": {
+     "pct": 13.75,
+     "lo": 12.45,
+     "hi": 15.05,
+     "n": 39544
+    },
+    "Aware of SEBI grievance mechanisms": {
+     "pct": 4.74,
+     "lo": 3.97,
+     "hi": 5.5,
+     "n": 39544
+    },
+    "Names RBI": {
+     "pct": 70.46,
+     "lo": 68.52,
+     "hi": 72.39,
+     "n": 39544
+    },
+    "Names SEBI": {
+     "pct": 17.54,
+     "lo": 16.29,
+     "hi": 18.79,
+     "n": 39544
+    },
+    "Names RBI but not SEBI": {
+     "pct": 55.0,
+     "lo": 53.19,
+     "hi": 56.81,
+     "n": 39544
+    },
+    "Wants fraud/scam training": {
+     "pct": 57.11,
+     "lo": 55.51,
+     "hi": 58.71,
+     "n": 39544
+    }
+   },
+   "Medium knowledge": {
+    "n": 10282,
+    "Police first": {
+     "pct": 58.49,
+     "lo": 55.43,
+     "hi": 61.56,
+     "n": 10282
+    },
+    "Broker first": {
+     "pct": 25.34,
+     "lo": 23.17,
+     "hi": 27.51,
+     "n": 10282
+    },
+    "SEBI first": {
+     "pct": 14.37,
+     "lo": 12.21,
+     "hi": 16.52,
+     "n": 10282
+    },
+    "Aware of SEBI grievance mechanisms": {
+     "pct": 5.08,
+     "lo": 3.27,
+     "hi": 6.9,
+     "n": 10282
+    },
+    "Names RBI": {
+     "pct": 85.75,
+     "lo": 83.96,
+     "hi": 87.54,
+     "n": 10282
+    },
+    "Names SEBI": {
+     "pct": 34.07,
+     "lo": 31.44,
+     "hi": 36.7,
+     "n": 10282
+    },
+    "Names RBI but not SEBI": {
+     "pct": 53.88,
+     "lo": 51.13,
+     "hi": 56.62,
+     "n": 10282
+    },
+    "Wants fraud/scam training": {
+     "pct": 65.83,
+     "lo": 63.0,
+     "hi": 68.66,
+     "n": 10282
+    }
+   },
+   "High knowledge": {
+    "n": 3531,
+    "Police first": {
+     "pct": 50.78,
+     "lo": 45.09,
+     "hi": 56.47,
+     "n": 3531
+    },
+    "Broker first": {
+     "pct": 24.16,
+     "lo": 20.49,
+     "hi": 27.84,
+     "n": 3531
+    },
+    "SEBI first": {
+     "pct": 23.97,
+     "lo": 19.95,
+     "hi": 27.99,
+     "n": 3531
+    },
+    "Aware of SEBI grievance mechanisms": {
+     "pct": 33.19,
+     "lo": 27.77,
+     "hi": 38.61,
+     "n": 3531
+    },
+    "Names RBI": {
+     "pct": 80.27,
+     "lo": 75.53,
+     "hi": 85.01,
+     "n": 3531
+    },
+    "Names SEBI": {
+     "pct": 52.0,
+     "lo": 45.75,
+     "hi": 58.25,
+     "n": 3531
+    },
+    "Names RBI but not SEBI": {
+     "pct": 32.44,
+     "lo": 27.91,
+     "hi": 36.98,
+     "n": 3531
+    },
+    "Wants fraud/scam training": {
+     "pct": 63.55,
+     "lo": 60.02,
+     "hi": 67.07,
+     "n": 3531
+    }
+   }
+  },
+  "published_check": [
+   {
+    "group": "All",
+    "measure": "Police first",
+    "ours": 61.55,
+    "published": 62
+   },
+   {
+    "group": "All",
+    "measure": "Broker first",
+    "ours": 21.77,
+    "published": 22
+   },
+   {
+    "group": "All",
+    "measure": "SEBI first",
+    "ours": 14.15,
+    "published": 14
+   },
+   {
+    "group": "All",
+    "measure": "Aware of SEBI grievance mechanisms",
+    "ours": 5.63,
+    "published": 6
+   },
+   {
+    "group": "All",
+    "measure": "Names RBI",
+    "ours": 73.2,
+    "published": 73
+   },
+   {
+    "group": "All",
+    "measure": "Names SEBI",
+    "ours": 21.2,
+    "published": 21
+   },
+   {
+    "group": "All",
+    "measure": "Wants fraud/scam training",
+    "ours": 58.7,
+    "published": 59
+   },
+   {
+    "group": "Investors",
+    "measure": "Police first",
+    "ours": 42.6,
+    "published": 43
+   },
+   {
+    "group": "Investors",
+    "measure": "Broker first",
+    "ours": 32.27,
+    "published": 32
+   },
+   {
+    "group": "Investors",
+    "measure": "SEBI first",
+    "ours": 23.94,
+    "published": 24
+   },
+   {
+    "group": "Investors",
+    "measure": "Aware of SEBI grievance mechanisms",
+    "ours": 19.95,
+    "published": 20
+   },
+   {
+    "group": "Investors",
+    "measure": "Wants fraud/scam training",
+    "ours": 60.23,
+    "published": 60
+   },
+   {
+    "group": "All non-investors",
+    "measure": "Police first",
+    "ours": 63.55,
+    "published": 64
+   },
+   {
+    "group": "All non-investors",
+    "measure": "Broker first",
+    "ours": 20.67,
+    "published": 21
+   },
+   {
+    "group": "All non-investors",
+    "measure": "SEBI first",
+    "ours": 13.12,
+    "published": 13
+   },
+   {
+    "group": "All non-investors",
+    "measure": "Aware of SEBI grievance mechanisms",
+    "ours": 4.13,
+    "published": 4
+   },
+   {
+    "group": "All non-investors",
+    "measure": "Wants fraud/scam training",
+    "ours": 58.53,
+    "published": 59
+   },
+   {
+    "group": "Urban",
+    "measure": "Police first",
+    "ours": 56.03,
+    "published": 56
+   },
+   {
+    "group": "Urban",
+    "measure": "Broker first",
+    "ours": 24.19,
+    "published": 24
+   },
+   {
+    "group": "Urban",
+    "measure": "SEBI first",
+    "ours": 16.62,
+    "published": 17
+   },
+   {
+    "group": "Urban",
+    "measure": "Aware of SEBI grievance mechanisms",
+    "ours": 9.44,
+    "published": 9
+   },
+   {
+    "group": "Rural",
+    "measure": "Police first",
+    "ours": 65.28,
+    "published": 65
+   },
+   {
+    "group": "Rural",
+    "measure": "Broker first",
+    "ours": 20.14,
+    "published": 20
+   },
+   {
+    "group": "Rural",
+    "measure": "SEBI first",
+    "ours": 12.48,
+    "published": 13
+   },
+   {
+    "group": "Rural",
+    "measure": "Aware of SEBI grievance mechanisms",
+    "ours": 3.06,
+    "published": 3
+   }
+  ],
+  "max_abs_gap_vs_published": 0.52,
+  "low_protection": {
+   "aware_noninvestors": {
+    "pct": 54.47,
+    "lo": 52.45,
+    "hi": 56.5,
+    "n": 21821
+   },
+   "components": {
+    "Low knowledge": {
+     "pct": 72.78,
+     "lo": 70.88,
+     "hi": 74.69,
+     "n": 21821
+    },
+    "Does not name SEBI": {
+     "pct": 75.28,
+     "lo": 73.7,
+     "hi": 76.86,
+     "n": 21821
+    },
+    "Unaware of grievance mechanisms": {
+     "pct": 95.12,
+     "lo": 94.15,
+     "hi": 96.08,
+     "n": 21821
+    }
+   },
+   "without_knowledge_condition": {
+    "pct": 72.33,
+    "lo": 70.65,
+    "hi": 74.02,
+    "n": 21821
+   },
+   "urban": {
+    "pct": 52.76,
+    "lo": 49.45,
+    "hi": 56.07,
+    "n": 12598
+   },
+   "rural": {
+    "pct": 55.78,
+    "lo": 53.36,
+    "hi": 58.21,
+    "n": 9223
+   },
+   "investors_for_comparison": {
+    "pct": 32.96,
+    "lo": 29.39,
+    "hi": 36.52,
+    "n": 21300
+   },
+   "rural_minus_urban": {
+    "diff_pp": 3.02,
+    "lo": -1.08,
+    "hi": 7.12
+   }
+  }
+ },
+ "task10_finfluencer_low_knowledge": {
+  "followers": 11912,
+  "rely_any": {
+   "pct": 62.86,
+   "lo": 59.47,
+   "hi": 66.24,
+   "n": 11912
+  },
+  "rely_most": {
+   "pct": 24.37,
+   "lo": 22.01,
+   "hi": 26.72,
+   "n": 11912
+  },
+  "low_knowledge": {
+   "pct": 63.75,
+   "lo": 60.32,
+   "hi": 67.18,
+   "n": 11912
+  },
+  "rely_any_and_low": {
+   "pct": 41.24,
+   "lo": 38.67,
+   "hi": 43.81,
+   "n": 11912
+  },
+  "rely_most_and_low": {
+   "pct": 16.99,
+   "lo": 14.98,
+   "hi": 19.0,
+   "n": 11912
+  },
+  "rely_any_and_low_response_level": {
+   "pct": 40.03,
+   "lo": 37.46,
+   "hi": 42.6,
+   "n": 13102
+  },
+  "low_among_reliers": {
+   "pct": 65.61,
+   "lo": 61.69,
+   "hi": 69.52,
+   "n": 7392
+  },
+  "low_among_non_reliers": {
+   "pct": 60.61,
+   "lo": 56.98,
+   "hi": 64.23,
+   "n": 4520
+  },
+  "diff_low_reliers_vs_not": {
+   "diff_pp": 5.0,
+   "lo": 1.85,
+   "hi": 8.15
+  }
+ }
+}
